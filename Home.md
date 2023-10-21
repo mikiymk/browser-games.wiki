@@ -1,7 +1,19 @@
 Welcome to the js-html-game wiki!
 
+# ゲーム一覧
+
+## チェス類
+
+- Chess
+- Shogi
+- Xiangqi
+- Janggi
+- Sittuyin
+- Makruk
+- Shatranj
+- Chaturanga
+
 Tic-tac-toe
-Chess
 Knight's Tour
 Mine Sweeper
 Shogi
