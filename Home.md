@@ -1,8 +1,6 @@
 Welcome to the js-html-game wiki!
 
-# ゲーム一覧
-
-## チェス類
+# ボードゲーム
 
 - Chess
 - Shogi
@@ -12,20 +10,21 @@ Welcome to the js-html-game wiki!
 - Makruk
 - Shatranj
 - Chaturanga
+- Tic-tac-toe
+- Knight's Tour
+- Reversi
+- Draughts
+- Backgammon
+- Go
 
-Tic-tac-toe
-Knight's Tour
+# カードゲーム
+
+- Poker
+- Card game
+
 Mine Sweeper
-Shogi
-Reversi
-Draughts
-Backgammon
-Go
 Mancala
 Hare games
-Xiangqi
-Poker
-Card game
 Mastermind
 Cetro
 Nine men's morris
