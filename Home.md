@@ -3,7 +3,7 @@ Welcome to the js-html-game wiki!
 # ボードゲーム
 
 - [Chess](Chess)
-- Shogi
+- [Shogi](Shogi)
 - Xiangqi
 - Janggi
 - Sittuyin
