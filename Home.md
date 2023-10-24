@@ -12,7 +12,7 @@ Welcome to the js-html-game wiki!
 - Chaturanga
 - Tic-tac-toe
 - Knight's Tour
-- Reversi
+- [Reversi](Reversi)
 - Draughts
 - Backgammon
 - Go
