@@ -2,17 +2,17 @@ Welcome to the js-html-game wiki!
 
 # ボードゲーム
 
-- [Chess](Chess)
-- [Shogi](Shogi)
-- Xiangqi
-- Janggi
+- [チェス](Chess)
+- [将棋](Shogi)
+- [象棋](Xiangqi)
+- [將棋](Janggi)
 - Sittuyin
 - Makruk
 - Shatranj
 - Chaturanga
 - Tic-tac-toe
 - Knight's Tour
-- [リバーシ](リバーシ)
+- [リバーシ](Reversi)
 - Draughts
 - Backgammon
 - Go
