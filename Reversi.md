@@ -15,7 +15,10 @@
 
 ## 初期配置
 
-![Initial placement](https://github.com/mikiymk/js-html-game/assets/65121726/96b8b746-bcf0-44dc-8ba0-c5e84ed886e3)
+<img src="https://github.com/mikiymk/js-html-game/assets/65121726/96b8b746-bcf0-44dc-8ba0-c5e84ed886e3" alt="Initial placement" height="200">
+
+中央の2×2マスに黒と白の石を交差するように2個ずつ置く。
+左下が黒になることが多い。
 
 ## 駒の動かし方
 
