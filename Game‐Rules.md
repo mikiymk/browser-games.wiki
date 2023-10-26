@@ -6,3 +6,5 @@ https://en.wikipedia.org/wiki/Game_mechanics
 
 # キャプチャ
 
+
+!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
