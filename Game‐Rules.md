@@ -8,3 +8,4 @@ https://en.wikipedia.org/wiki/Game_mechanics
 
 
 !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+!"#$%&'()* ,‐. :; = ?@[\]^_`{|}~
