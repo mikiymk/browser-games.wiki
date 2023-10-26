@@ -2,31 +2,52 @@ Welcome to the js-html-game wiki!
 
 # ボードゲーム
 
+## 1人ボードゲーム
+
+- [ナイトツアー](Knight's-tour)
+
+## 2人対戦ボードゲーム
+
 - [チェス](Chess)
 - [将棋](Shogi)
 - [象棋](Xiangqi)
 - [將棋](Janggi)
 - [シットゥイン](Sittuyin)
-- [マックルック](Makruk)
+- [マークルック](Makruk)
 - [シャトランジ](Shatranj)
 - [チャトランガ](Chaturanga)
-- Tic-tac-toe
-- Knight's Tour
+- [チェッカー](Draughts)
+- [バックギャモン](Backgammon)
+- [囲碁](Go)
 - [リバーシ](Reversi)
-- Draughts
-- Backgammon
-- Go
+- [マンカラ](Mancala)
+- [三目並べ](Tic-tac-toe)
+- [野ウサギと猟犬](Hare)
+- [セトロ](Cetro)
+
+## 3人以上協力ボードゲーム
+
+## 3人以上対戦ボードゲーム
+
+## 3人以上協力ボードゲーム
 
 # カードゲーム
 
 - Poker
 - Card game
 
-Mine Sweeper
-Mancala
-Hare games
-Mastermind
-Cetro
+# 頭脳ゲーム
+
+- [マスターマインド](Mastermind)
+
+# コンピュータゲーム
+
+- [マインスイーパ](Mine-Sweeper)
+- [スネーク](Snake)
+- [3マッチパズル](3-match-puzzle)
+- [ブロック崩し](Breakout)
+- [テトリス](Tetris)
+
 Nine men's morris
 Halma
 Seeka (https://www.hanayamatoys.co.jp/wp/wp-content/uploads/2021/05/bc0ad55535bbb19e0843835f47aaf3e3.pdf)
@@ -189,3 +210,4 @@ https://en.wikipedia.org/wiki/Shogi_variant
 https://en.wikipedia.org/wiki/List_of_Xiangqi_variants
 https://en.wikipedia.org/wiki/List_of_Janggi_variants
 https://en.wikipedia.org/wiki/List_of_patience_games
+https://en.wikipedia.org/wiki/List_of_puzzle_video_games
