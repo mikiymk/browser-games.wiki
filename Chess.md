@@ -1,5 +1,7 @@
 チェス
 
+<img src="/mikiymk/js-html-game/blob/main/src/images/chess/knight-black.svg" alt="knight piece" height="60" width="60" />
+
 # 使用する道具
 
 - 8×8のチェス盤。
