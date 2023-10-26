@@ -142,6 +142,7 @@ Tafl
     Watermelon Chess
     Reversi
     Go
+哲学飛将碁
 
 # リンク
 
