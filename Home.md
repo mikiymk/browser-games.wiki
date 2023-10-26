@@ -170,3 +170,7 @@ https://games.porg.es/
 https://www.theboardgamefamily.com/2013/10/your-top-100-board-games/
 https://www.ranker.com/crowdranked-list/the-best-board-games-of-all-time
 https://chrisbogert.wixsite.com/chaturanga-family
+https://en.wikipedia.org/wiki/Chess_variant
+https://en.wikipedia.org/wiki/Shogi_variant
+https://en.wikipedia.org/wiki/List_of_Xiangqi_variants
+https://en.wikipedia.org/wiki/List_of_Janggi_variants
