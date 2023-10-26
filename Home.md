@@ -188,3 +188,4 @@ https://en.wikipedia.org/wiki/Chess_variant
 https://en.wikipedia.org/wiki/Shogi_variant
 https://en.wikipedia.org/wiki/List_of_Xiangqi_variants
 https://en.wikipedia.org/wiki/List_of_Janggi_variants
+https://en.wikipedia.org/wiki/List_of_patience_games
