@@ -13,6 +13,10 @@
 
 黒と白が交互に石を一つずつ置いて、最後により多くの石を持つことを目指す。
 
+## 初期配置
+
+![Initial placement](https://github.com/mikiymk/js-html-game/assets/65121726/96b8b746-bcf0-44dc-8ba0-c5e84ed886e3)
+
 ## 駒の動かし方
 
 - 自分の石を一つ盤のマスの中に置く。
