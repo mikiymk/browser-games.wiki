@@ -1,6 +1,6 @@
 将棋
 
-- [Wikipedia:ja:将棋](https://ja.wikipedia.org/wiki/%E5%B0%86%E6%A3%8B#%E3%83%AB%E3%83%BC%E3%83%AB)
+- [Wikipedia:ja:将棋](https://ja.wikipedia.org/wiki/%E5%B0%86%E6%A3%8B)
 
 # 使用する道具
 
