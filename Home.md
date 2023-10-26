@@ -6,10 +6,10 @@ Welcome to the js-html-game wiki!
 - [将棋](Shogi)
 - [象棋](Xiangqi)
 - [將棋](Janggi)
-- Sittuyin
-- Makruk
-- Shatranj
-- Chaturanga
+- [シットゥイン](Sittuyin)
+- [マックルック](Makruk)
+- [シャトランジ](Shatranj)
+- [チャトランガ](Chaturanga)
 - Tic-tac-toe
 - Knight's Tour
 - [リバーシ](Reversi)
