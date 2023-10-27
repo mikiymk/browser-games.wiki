@@ -5,11 +5,6 @@ Welcome to the js-html-game wiki!
 - [紙とペンのゲーム](List-Paper-and-Pencil-Game)
 - [コンピュータゲーム](List-Computer-Game)
 
-# 紙とペンのゲーム
-
-- [三目並べ](Noughts-and-Crosses)
-- [マスターマインド](Mastermind)
-
 # コンピュータゲーム
 
 - [マインスイーパ](Mine-Sweeper)
