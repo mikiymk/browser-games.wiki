@@ -34,6 +34,8 @@ Welcome to the js-html-game wiki!
 # カードゲーム
 
 - Poker
+- Patience
+- Trick-taking game
 - [クロンダイク](Klondike)
 
 # 頭脳ゲーム
