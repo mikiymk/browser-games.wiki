@@ -5,13 +5,6 @@ Welcome to the js-html-game wiki!
 - [紙とペンのゲーム](List-Paper-and-Pencil-Game)
 - [コンピュータゲーム](List-Computer-Game)
 
-# カードゲーム
-
-- Poker
-- Patience
-- Trick-taking game
-- [クロンダイク](Klondike)
-
 # 紙とペンのゲーム
 
 - [三目並べ](Noughts-and-Crosses)
