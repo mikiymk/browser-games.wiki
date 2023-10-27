@@ -4,7 +4,7 @@ Welcome to the js-html-game wiki!
 
 ## 1人ボードゲーム
 
-- [ナイトツアー](Knight's-tour)
+- [ナイトツアー](Knight's tour)
 
 ## 2人対戦ボードゲーム
 
@@ -21,7 +21,6 @@ Welcome to the js-html-game wiki!
 - [囲碁](Go)
 - [リバーシ](Reversi)
 - [マンカラ](Mancala)
-- [三目並べ](Tic-tac-toe)
 - [野ウサギと猟犬](Hare)
 - [セトロ](Cetro)
 
@@ -38,15 +37,16 @@ Welcome to the js-html-game wiki!
 - Trick-taking game
 - [クロンダイク](Klondike)
 
-# 頭脳ゲーム
+# 紙とペンのゲーム
 
+- [三目並べ](Noughts and Crosses)
 - [マスターマインド](Mastermind)
 
 # コンピュータゲーム
 
-- [マインスイーパ](Mine-Sweeper)
+- [マインスイーパ](Mine Sweeper)
 - [スネーク](Snake)
-- [3マッチパズル](3-match-puzzle)
+- [3マッチパズル](3 March)
 - [ブロック崩し](Breakout)
 - [テトリス](Tetris)
 
