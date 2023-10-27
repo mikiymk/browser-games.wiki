@@ -5,14 +5,6 @@ Welcome to the js-html-game wiki!
 - [紙とペンのゲーム](List-Paper-and-Pencil-Game)
 - [コンピュータゲーム](List-Computer-Game)
 
-# コンピュータゲーム
-
-- [マインスイーパ](Mine-Sweeper)
-- [スネーク](Snake)
-- [3マッチパズル](3-March)
-- [ブロック崩し](Breakout)
-- [テトリス](Tetris)
-
 Nine men's morris
 Halma
 Seeka (https://www.hanayamatoys.co.jp/wp/wp-content/uploads/2021/05/bc0ad55535bbb19e0843835f47aaf3e3.pdf)
