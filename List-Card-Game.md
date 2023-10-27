@@ -1,0 +1,4 @@
+- Poker
+- Patience
+- Trick-taking game
+- [クロンダイク](Klondike)
