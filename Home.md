@@ -1,5 +1,10 @@
 Welcome to the js-html-game wiki!
 
+- [ボードゲーム](List:Board-Game)
+- [カードゲーム](List:Card-Game)
+- [紙とペンのゲーム](List:Paper-and-Pencil-Game)
+- [コンピュータゲーム](List:Computer-Game)
+
 # ボードゲーム
 
 ## 1人ボードゲーム
