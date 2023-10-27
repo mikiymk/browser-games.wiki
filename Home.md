@@ -34,7 +34,7 @@ Welcome to the js-html-game wiki!
 # カードゲーム
 
 - Poker
-- Card game
+- [クロンダイク](Klondike)
 
 # 頭脳ゲーム
 
