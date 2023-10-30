@@ -5,123 +5,8 @@ Welcome to the js-html-game wiki!
 - [紙とペンのゲーム](List-Paper-and-Pencil-Game)
 - [コンピュータゲーム](List-Computer-Game)
 
-Nine men's morris
-Halma
 Seeka (https://www.hanayamatoys.co.jp/wp/wp-content/uploads/2021/05/bc0ad55535bbb19e0843835f47aaf3e3.pdf)
-Agon
-Camelot
-Fanorona
-Fox games
-Janggi
-Chaturanga
-Sittuyin
-Makruk
-Alquerque
-Tafl
 
-    Chess
-    Chaturaji
-    Chaturanga
-    Courier chess
-    Grant Acedrex
-    Shogi
-        Sho shogi
-        Heian shogi
-        Wa shogi
-        Chu shogi
-        Heian dai shogi
-        Dai shogi
-        Tenjiku dai shogi
-        Dai dai shogi
-        Maka dai dai shogi
-        Tai shogi
-        Taikyoku shogi
-        Dobutsu shogi
-        Tori shogi
-        Ko shogi
-        Hakkougi
-        Micro Shogi
-        Minishogi
-        Kyoto shogi
-        Goro goro shogi
-        Judkins shogi
-        Whale shogi
-        Yari shogi
-        EuroShogi
-        Cannon shogi
-        Hand shogi
-        Unashogi
-        Masonic shogi
-        Hexshogi
-        Trishogi
-        Okisaki shogi
-        Great whale shogi
-        Sannin shogi
-        Yonin shogi
-        Ito shogi
-        Space shogi
-        Kyo shogi
-    Xiangqi
-        Kawanakajima shogi
-        Banqi
-        Congo
-        Manchu chess
-        Game of the Three Friends
-        Game of the Three Kingdoms
-        Game of the Seven Kingdoms
-    Yan Xiangqi
-    Janggi
-        Gwangsanghui
-        Sanjangjanggi
-        Da-in-yongjanggi
-        Kkomajanggi
-        Dongtakjanggi
-        Eopgijanggi
-        Gungjanggi
-        Tapjanggi
-    Sittuyin
-    Makruk
-    Hiashatar
-    Shatranj
-    Gwangsanghui
-    Senterej
-    Short assize
-    Tamerlane chess
-    Banqi
-    Chandraki
-    Game of the Three Kingdoms
-    Indian chess
-    Jungle
-    Ka Ok
-    Main Chator
-    Ouk Chaktrang
-    Mak-yek
-    Samantsy
-    Shatar
-
-    Jul-Gonu
-    Hasami shogi
-    Dai hasami shogi
-    Mak-yek
-    Apit-sodok
-    Rek
-    Min Rek Chanh
-    Gala
-    Ming Mang
-    Gundru
-    Seega
-    Ludus latrunculorum
-    Petteia
-    Firdawsi's Nard
-    Tafl
-    Agon
-    Awithlaknakwe
-    Bizingo
-    Watermelon Chess
-    Reversi
-    Go
-哲学飛将碁
-ロリット
 カップル
 キャンフィールド
 クロンダイク
@@ -131,9 +16,6 @@ Tafl
 ピラミッド
 フリーセル
 四つ葉のクローバー
-上海
-四川省
-15パズル
 
 # リンク
 
