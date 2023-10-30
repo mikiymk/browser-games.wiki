@@ -33,8 +33,8 @@
   - [三国象棋](Game-of-the-Three-Kingdoms)
   - [インド・チェス](Indian-chess)
   - [鬥獸棋](Jungle)
-  - [マーク・ヤーク](Mak-yek)
-    - [アピト・ソドク](Apit-sodok)
+  - [マーク・ヤーク](Mak-yek) (mak=ビンロウジの実、yek=割る)
+    - [アピト・ソドク](Apit-sodok) (apit=はさむ、sodok=シャベル)
     - [メイン・チャトール](Main-chator)
     - [レイク](Rek)
     - [ミン・レイク・チャン](Min-Rek-Chanh)
@@ -104,133 +104,70 @@
 - [野ウサギと猟犬](Hare)
 - [セトロ](Cetro)
 - [九人モリス](Nine-men's-morris)
+  - [三人モリス](Three-men's-morris)
+  - [六人モリス](Six-men's-morris)
+  - [十二人モリス](Twelve-men's-morris)
 - [哲学飛将碁](Philosophy-shogi-checkers)
-- [Halma](ハルマ)
+- [ハルマ](Halma)
 - [シーガ](Seega)
 - [アゴーン](Agon)
 - [キャメロット](Camelot)
 - [アルキルケ](Alquerque)
 
-  - Adugo
-  - Komikan
-    [Komikan](https://en.wikipedia.org/wiki/Komikan),
-    [Rimau](https://en.wikipedia.org/wiki/Rimau),
-    [Rimau-rimau](https://en.wikipedia.org/wiki/Rimau-rimau),
-    [Main Tapal Empat](https://en.wikipedia.org/wiki/Main_Tapal_Empat),
-    [Bagha-Chall](https://en.wikipedia.org/wiki/Bagha-Chall)
-  - Rimau
-    [Rimau-rimau](https://en.wikipedia.org/wiki/Rimau-rimau)
-    [Main Tapal Empat](https://en.wikipedia.org/wiki/Main_Tapal_Empat)
-    [Bagha-Chall](https://en.wikipedia.org/wiki/Bagha-Chall)
-    [Adugo](https://en.wikipedia.org/wiki/Adugo)
-    [Komikan](https://en.wikipedia.org/wiki/Komikan)
-    [Bagh bandi](https://en.wikipedia.org/wiki/Bagh_bandi)
-    [Sher-bakar](https://en.wikipedia.org/wiki/Sher-bakar)
-    [Catch the Hare](https://en.wikipedia.org/wiki/Catch_the_Hare)
-    [Buga-shadara](https://en.wikipedia.org/wiki/Buga-shadara)
-  - Rimau-rimau
-    This family includes games like [Bagh-Chal](https://en.wikipedia.org/wiki/Bagh-Chal), [Main Tapal Empat](https://en.wikipedia.org/wiki/Main_Tapal_Empat), [Aadu puli attam](https://en.wikipedia.org/wiki/Aadu_puli_attam), [Catch the Hare](https://en.wikipedia.org/wiki/Catch_the_Hare), [Sua Ghin Gnua](https://en.wikipedia.org/wiki/Sua_Ghin_Gnua), the [Fox games](https://en.wikipedia.org/wiki/Fox_games), [Buga-shadara](https://en.wikipedia.org/wiki/Buga-shadara), and many more
-  - Bagh bandi
-    [Sher-bakar](https://en.wikipedia.org/wiki/Sher-bakar)
-    [Main Tapal Empat](https://en.wikipedia.org/wiki/Main_Tapal_Empat)
-    [Bagha-Chall](https://en.wikipedia.org/wiki/Bagha-Chall)
-    [Aadu puli attam](https://en.wikipedia.org/wiki/Aadu_puli_attam)
-    [Rimau](https://en.wikipedia.org/wiki/Rimau)
-    [Rimau-rimau](https://en.wikipedia.org/wiki/Rimau-rimau)
-    [Adugo](https://en.wikipedia.org/wiki/Adugo)
-    [Komikan](https://en.wikipedia.org/wiki/Komikan)
-    [Buga-shadara](https://en.wikipedia.org/wiki/Buga-shadara)
-    [Kungser](https://en.wikipedia.org/w/index.php?title=Kungser&action=edit&redlink=1)
-    [Mekha-Puli](https://en.wikipedia.org/w/index.php?title=Mekha-Puli&action=edit&redlink=1)
-  - Bagh-Chal
-    https://en.wikipedia.org/wiki/Lambs_and_Tigers
-  - Buga-shadara
-    [Rimau](https://en.wikipedia.org/wiki/Rimau)
-    [Main tapal empat](https://en.wikipedia.org/wiki/Main_tapal_empat)
-    [Bagha-Chal](https://en.wikipedia.org/w/index.php?title=Bagha-Chal&action=edit&redlink=1)
-    [Aadu puli attam](https://en.wikipedia.org/wiki/Aadu_puli_attam)
-    [Fox games](https://en.wikipedia.org/wiki/Fox_games)
-    [Adugo](https://en.wikipedia.org/wiki/Adugo)
-    [Komikan](https://en.wikipedia.org/wiki/Komikan)
-    [Kaooa](https://en.wikipedia.org/wiki/Kaooa)
+  - [アドゥゴ](Adugo)
+  - [アイヤワスタニ](Aiyawatstani)
+  - [トゥクヴナウォピ](Tukvnanawopi)
+  - [トゥクナナブピ](Tuknanavuhpi)
+  - [ハルバガ](Kharbaga)
+  - [アルケルケ](Alquerque)
+  - [アルメニア・チェッカー](Armenian-draughts)
+  - [アスター](Astar)
+  - [バーグ・バンディ](Bagh-bandi)
+  - [バグ・チャル](Bagh-Chal)
+    - Bagha-Chal
+    - Bagha-Chall
+  - [ブガ・シャダラ](Buga-shadara)
+  - [蝶々](Butterfly)
+  - [野ウサギを捕まえる](Catch-the-Hare)
+  - [クローダ](Croda)
+  - [ダメオ](Dameo)
+  - [チェッカー](Draughts)
+  - [イギリス・チェッカー](English-draughts)
+  - [フェリ](Felli)
+  - [フェテイ](Fetaix)
+  - [キツネゲーム](Fox-games)
+  - [ハイ・ジャンプ](High-Jump)
+  - [国際チェッカー](International-draughts)
+  - [カオーア](Kaooa) (ハゲワシとカラス)
+  - [ケニー](Keny)
+  - [クライブガ](Khreibga)
+  - [コムイカン](Komikan)
+  - [コナネ](Konane)
+  - [コツ・エリマ](Kotu-Ellima)
+  - [クンサー](Kungser)
+  - [子羊と虎](Lambs-and-Tigers)
+    - Aadu puli attam
+    - Pulijudam
+  - [ラウ・カタ・カティ](Lau-kata-kati)
+  - [マイン・タパル・アンパ](Main-tapal-empat)
+  - [メカ・プリ](Mekha-Puli)
+  - [メウリムエン・リムエン・ド](Meurimueng-rimueng-do)
+  - [ペラリカツマ](Peralikatuma)
+  - [パーマイネン・タバル](Permainan-Tabal)
+  - [リマウ](Rimau)
+  - [リマウ・リマウ](Rimau-rimau)
+  - [シャー・ベーカー](Sher-bakar)
+  - [十六人の兵士](Sixteen-Soldiers) (Sholo guti)
+  - [スア・ギン・グヌア](Sua-Ghin-Gnua)
+  - [タンザニア・チェッカー](Tanzanian-draughts)
+  - [テルヒチュ](Terhuchu)
+  - [四十の虎ゲーム](Tiger-game-played-with-forty) (meurimueng-rimueng peuet ploh)
+    - [サトエル](Satoel)
+  - [トビト](Tobit)
+  - [トルコ・チェッカー](Turkish-draughts) (Dama)
+  - [ザマ](Zamma)
+  - [二十四子抓王倫](Capture-Wang-Lun)
 
-    [Kungser](https://en.wikipedia.org/w/index.php?title=Kungser&action=edit&redlink=1)
-
-- English draughts
-  [Alquerque](https://en.wikipedia.org/wiki/Alquerque)
-  [Dameo](https://en.wikipedia.org/wiki/Dameo)
-  [High Jump](<https://en.wikipedia.org/wiki/High_Jump_(game)>)
-  [International draughts](https://en.wikipedia.org/wiki/International_draughts)
-  [Konane](https://en.wikipedia.org/wiki/Konane)
-  [List of draughts players](https://en.wikipedia.org/wiki/List_of_draughts_players)
-  [List of world championships in mind sports](https://en.wikipedia.org/wiki/List_of_world_championships_in_mind_sports)
-  [List winners of Czech Republic championship in English draughts](https://en.wikipedia.org/wiki/List_winners_of_Czech_Republic_championship_in_English_draughts)
-  [Tanzanian draughts](https://en.wikipedia.org/wiki/Tanzanian_draughts)
-  [World Checkers/Draughts Championship](https://en.wikipedia.org/wiki/World_Checkers/Draughts_Championship)
-- Fetaix
-  [Alquerque](https://en.wikipedia.org/wiki/Alquerque)
-  [Kharbaga](https://en.wikipedia.org/wiki/Kharbaga)
-  [Zamma](https://en.wikipedia.org/wiki/Zamma)
-  [Meurimueng-rimueng peuet ploh](https://en.wikipedia.org/wiki/Meurimueng-rimueng_peuet_ploh)
-- Kharbaga - Tukvnanawopi
-  [Tuknanavuhpi](https://en.wikipedia.org/wiki/Tuknanavuhpi)
-  [Aiyawatstani](https://en.wikipedia.org/w/index.php?title=Aiyawatstani&action=edit&redlink=1)
-  [Kharbaga](https://en.wikipedia.org/wiki/Kharbaga)
-  [Draughts](https://en.wikipedia.org/wiki/Draughts)
-  [Alquerque](https://en.wikipedia.org/wiki/Alquerque)
-  [Zamma](https://en.wikipedia.org/wiki/Zamma)
-  Kharbaga
-  [Draughts](https://en.wikipedia.org/wiki/Draughts)
-  [Alquerque](https://en.wikipedia.org/wiki/Alquerque)
-  [Felli](https://en.wikipedia.org/wiki/Felli)
-- Kotu Ellima
-  https://en.wikipedia.org/wiki/Peralikatuma
-  [Peralikatuma](https://en.wikipedia.org/wiki/Peralikatuma)
-  [Sixteen Soldiers (Sholo guti)](https://en.wikipedia.org/wiki/Sixteen*Soldiers)
-  [Permainan-Tabal](https://en.wikipedia.org/wiki/Permainan-Tabal)
-  [Draughts](https://en.wikipedia.org/wiki/Draughts)
-  [Alquerque](https://en.wikipedia.org/wiki/Alquerque)
-  [Terhuchu](https://en.wikipedia.org/wiki/Terhuchu), and the variant called War Game
-  [Meurimueng-rimueng peuet ploh](https://en.wikipedia.org/wiki/Meurimueng-rimueng_peuet_ploh)
-  [Satoel](https://en.wikipedia.org/wiki/Satoel)
-  [Astar (game)](<https://en.wikipedia.org/wiki/Astar*(game)>)
-- Tiger game played with forty
-  (meurimueng-rimueng peuet ploh)
-  [Kharbaga](https://en.wikipedia.org/wiki/Kharbaga)
-  [Meurimueng-rimueng-do](https://en.wikipedia.org/wiki/Meurimueng-rimueng-do)
-- Peralikatuma
-  [Kotu Ellima](https://en.wikipedia.org/wiki/Kotu*Ellima)
-  [Sixteen Soldiers (Sholo guti)](https://en.wikipedia.org/wiki/Sixteen_Soldiers)
-  [Permainan-Tabal](https://en.wikipedia.org/wiki/Permainan-Tabal)
-  [Draughts](https://en.wikipedia.org/wiki/Draughts)
-  [Alquerque](https://en.wikipedia.org/wiki/Alquerque)
-  [Terhuchu](https://en.wikipedia.org/wiki/Terhuchu), and the variant called War Game
-  [Meurimueng-rimueng peuet ploh](https://en.wikipedia.org/wiki/Meurimueng-rimueng_peuet_ploh)
-  [Satoel](https://en.wikipedia.org/wiki/Satoel)
-  [Astar (game)](<https://en.wikipedia.org/wiki/Astar*(game)>)
-- Permainan-Tabal
-- Turkish draughts (Dama)
-  - Armenian draughts
-  - Keny
-  - Croda
-  - Dameo
-  - https://en.wikipedia.org/wiki/Tobit\_(game)
-- Sher-bakar
-  [Bagh bandi](https://en.wikipedia.org/wiki/Bagh_bandi)
-  [Main Tapal Empat](https://en.wikipedia.org/wiki/Main_Tapal_Empat)
-  [Aadu puli attam](https://en.wikipedia.org/wiki/Aadu_puli_attam)
-  [Bagha-Chall](https://en.wikipedia.org/wiki/Bagha-Chall)
-  [Rimau](https://en.wikipedia.org/wiki/Rimau)
-  [Rimau-rimau](https://en.wikipedia.org/wiki/Rimau-rimau)
-  [Adugo](https://en.wikipedia.org/wiki/Adugo)
-  [Komikan](https://en.wikipedia.org/wiki/Komikan)
-  [Buga-shadara](https://en.wikipedia.org/wiki/Buga-shadara)
-  [Kungser](https://en.wikipedia.org/w/index.php?title=Kungser&action=edit&redlink=1)
-  [二十四子抓王倫](https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%AD%90%E6%8A%93%E7%8E%8B%E5%80%AB)
-- Zamma
-  [Felli](https://en.wikipedia.org/wiki/Felli)
-  [Kharbaga](https://en.wikipedia.org/wiki/Kharbaga)
-  [Khreibga](https://en.wikipedia.org/w/index.php?title=Khreibga&action=edit&redlink=1)
 - Fanorona
 - Tafl
   - Alea evangelii
@@ -246,18 +183,6 @@
 - Fidchell
 - Fox games
 - Kōnane
-
-# 二人協力ボードゲーム
-
-# 三人以上対戦ボードゲーム
-
-- ロリット
-- Leap Frog
-
-# 三人以上協力ボードゲーム
-
-Seeka (https://www.hanayamatoys.co.jp/wp/wp-content/uploads/2021/05/bc0ad55535bbb19e0843835f47aaf3e3.pdf)
-
 - Jul-Gonu
   - Hasami shogi
   - Dai hasami shogi
@@ -279,3 +204,12 @@ Seeka (https://www.hanayamatoys.co.jp/wp/wp-content/uploads/2021/05/bc0ad55535bb
   - Watermelon Chess
   - Reversi
   - Go
+
+# 二人協力ボードゲーム
+
+# 三人以上対戦ボードゲーム
+
+- ロリット
+- Leap Frog
+
+# 三人以上協力ボードゲーム
