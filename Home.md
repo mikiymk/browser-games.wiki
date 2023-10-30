@@ -1,4 +1,5 @@
-Welcome to the js-html-game wiki!
+js-html-game wiki へようこそ!
+制作済みのゲーム、制作中のゲーム、制作予定のゲームをリストしています。
 
 - [ボードゲーム](List-Board-Game)
 - [カードゲーム](List-Card-Game)
@@ -17,11 +18,19 @@ Welcome to the js-html-game wiki!
 - [Wikipedia:en:Category:Puzzles](https://en.wikipedia.org/wiki/Category:Puzzles)
 - [Wikipedia:en:Chess variant](https://en.wikipedia.org/wiki/Chess_variant)
 - [Wikipedia:en:List of abstract strategy games](https://en.wikipedia.org/wiki/List_of_abstract_strategy_games)
+- [Wikipedia:en:List of cross and circle games](https://en.wikipedia.org/wiki/List_of_cross_and_circle_games)
 - [Wikipedia:en:List of Janggi variants](https://en.wikipedia.org/wiki/List_of_Janggi_variants)
+- [Wikipedia:en:List of mancala games](https://en.wikipedia.org/wiki/List_of_mancala_games)
 - [Wikipedia:en:List of patience games](https://en.wikipedia.org/wiki/List_of_patience_games)
 - [Wikipedia:en:List of puzzle topics](https://en.wikipedia.org/wiki/List_of_puzzle_topics)
 - [Wikipedia:en:List of puzzle video games](https://en.wikipedia.org/wiki/List_of_puzzle_video_games)
 - [Wikipedia:en:List of Xiangqi variants](https://en.wikipedia.org/wiki/List_of_Xiangqi_variants)
+- [Wikipedia:en:List of dice games](https://en.wikipedia.org/wiki/List_of_dice_games)
+- [Wikipedia:en:List of domino games](https://en.wikipedia.org/wiki/List_of_domino_games)
+- [Wikipedia:en:List of card games by number of cards](https://en.wikipedia.org/wiki/List_of_card_games_by_number_of_cards)
+- [Wikipedia:en:List of traditional Japanese games](https://en.wikipedia.org/wiki/List_of_traditional_Japanese_games)
+- [Wikipedia:en:List of Japanese board games](https://en.wikipedia.org/wiki/List_of_Japanese_board_games)
+- [Wikipedia:en:List of trick-taking games](https://en.wikipedia.org/wiki/List_of_trick-taking_games)
 - [Wikipedia:en:Shogi variant](https://en.wikipedia.org/wiki/Shogi_variant)
 - [Wikipedia:en:Tabletop game](https://en.wikipedia.org/wiki/Tabletop_game)
 - [Wikipedia:zh:中國象棋變體](https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%B1%A1%E6%A3%8B%E8%AE%8A%E9%AB%94)
