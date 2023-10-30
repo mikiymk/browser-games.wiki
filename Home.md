@@ -52,3 +52,4 @@ https://en.wikipedia.org/wiki/List_of_patience_games
 https://en.wikipedia.org/wiki/List_of_puzzle_video_games
 https://www.asahi-net.or.jp/~rp9h-tkhs/dentou.htm
 https://bucketlistjourney.net/card-game-list/
+https://www.bkgm.com/variants/
