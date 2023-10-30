@@ -1,10 +1,10 @@
 # 1人ボードゲーム
 
 - [ナイトツアー](Knight's-tour)
-上海
-四川省
-15パズル
-Peg solitaire
+- [上海](Shanghai)
+- [四川省](Shisen-Sho)
+- [15パズル](15-Puzzle)
+- [ペグ・ソリティア](Peg-solitaire)
 
 # 2人対戦ボードゲーム
 
