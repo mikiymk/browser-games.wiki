@@ -5,51 +5,42 @@ Welcome to the js-html-game wiki!
 - [紙とペンのゲーム](List-Paper-and-Pencil-Game)
 - [コンピュータゲーム](List-Computer-Game)
 
-Seeka (https://www.hanayamatoys.co.jp/wp/wp-content/uploads/2021/05/bc0ad55535bbb19e0843835f47aaf3e3.pdf)
-
-カップル
-キャンフィールド
-クロンダイク
-ゴルフ
-トライピークス
-スパイダー
-ピラミッド
-フリーセル
-四つ葉のクローバー
-
 # リンク
 
-https://en.wikipedia.org/wiki/Tabletop_game
-https://en.wikipedia.org/wiki/List_of_abstract_strategy_games
-https://en.wikipedia.org/wiki/List_of_puzzle_topics
-https://en.wikipedia.org/wiki/Category:Logic_puzzles
-https://en.wikipedia.org/wiki/Category:Abstract_strategy_games
-https://en.wikipedia.org/wiki/Category:Board_games
-https://en.wikipedia.org/wiki/Category:Dice_games
-https://en.wikipedia.org/wiki/Category:Card_games
-https://en.wikipedia.org/wiki/Category:Marble_games
-https://en.wikipedia.org/wiki/Category:Paper-and-pencil_games
-https://en.wikipedia.org/wiki/Category:Puzzles
-https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%B1%A1%E6%A3%8B%E8%AE%8A%E9%AB%94
-https://boardgamegeek.com/
-https://www.nakajim.net/index.php
-https://w.atwiki.jp/zillionsofgames/
-https://w.atwiki.jp/shogi-variants/
-https://wikiwiki.jp/shogivariant/
-https://www.zillions-of-games.com/games/index.html
-https://www.chessvariants.com/alphabet.html
-http://www.shogi.net/variants/variants.html
-http://mlwi.magix.net/bg/index.htm
-https://games.porg.es/
-https://www.theboardgamefamily.com/2013/10/your-top-100-board-games/
-https://www.ranker.com/crowdranked-list/the-best-board-games-of-all-time
-https://chrisbogert.wixsite.com/chaturanga-family
-https://en.wikipedia.org/wiki/Chess_variant
-https://en.wikipedia.org/wiki/Shogi_variant
-https://en.wikipedia.org/wiki/List_of_Xiangqi_variants
-https://en.wikipedia.org/wiki/List_of_Janggi_variants
-https://en.wikipedia.org/wiki/List_of_patience_games
-https://en.wikipedia.org/wiki/List_of_puzzle_video_games
-https://www.asahi-net.or.jp/~rp9h-tkhs/dentou.htm
-https://bucketlistjourney.net/card-game-list/
-https://www.bkgm.com/variants/
+- [Wikipedia:en:Category:Abstract strategy games](https://en.wikipedia.org/wiki/Category:Abstract_strategy_games)
+- [Wikipedia:en:Category:Board games](https://en.wikipedia.org/wiki/Category:Board_games)
+- [Wikipedia:en:Category:Card games](https://en.wikipedia.org/wiki/Category:Card_games)
+- [Wikipedia:en:Category:Dice games](https://en.wikipedia.org/wiki/Category:Dice_games)
+- [Wikipedia:en:Category:Logic puzzles](https://en.wikipedia.org/wiki/Category:Logic_puzzles)
+- [Wikipedia:en:Category:Marble games](https://en.wikipedia.org/wiki/Category:Marble_games)
+- [Wikipedia:en:Category:Paper-and-pencil games](https://en.wikipedia.org/wiki/Category:Paper-and-pencil_games)
+- [Wikipedia:en:Category:Puzzles](https://en.wikipedia.org/wiki/Category:Puzzles)
+- [Wikipedia:en:Chess variant](https://en.wikipedia.org/wiki/Chess_variant)
+- [Wikipedia:en:List of abstract strategy games](https://en.wikipedia.org/wiki/List_of_abstract_strategy_games)
+- [Wikipedia:en:List of Janggi variants](https://en.wikipedia.org/wiki/List_of_Janggi_variants)
+- [Wikipedia:en:List of patience games](https://en.wikipedia.org/wiki/List_of_patience_games)
+- [Wikipedia:en:List of puzzle topics](https://en.wikipedia.org/wiki/List_of_puzzle_topics)
+- [Wikipedia:en:List of puzzle video games](https://en.wikipedia.org/wiki/List_of_puzzle_video_games)
+- [Wikipedia:en:List of Xiangqi variants](https://en.wikipedia.org/wiki/List_of_Xiangqi_variants)
+- [Wikipedia:en:Shogi variant](https://en.wikipedia.org/wiki/Shogi_variant)
+- [Wikipedia:en:Tabletop game](https://en.wikipedia.org/wiki/Tabletop_game)
+- [Wikipedia:zh:中國象棋變體](https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%B1%A1%E6%A3%8B%E8%AE%8A%E9%AB%94)
+- [BoardGameGeek](https://boardgamegeek.com/)
+- [Ways to Play](https://games.porg.es/)
+- [Board and Pieces](https://sites.google.com/site/boardandpieces/home)
+- [Zillions of Games](https://www.zillions-of-games.com/games/index.html)
+- [Chaturanga Family](https://chrisbogert.wixsite.com/chaturanga-family)
+- [Chess Variants:アルファベット順索引](https://www.chessvariants.com/alphabet.html)
+- [Shogi Valiants](http://www.shogi.net/variants/variants.html)
+- [Traditional Board Games](http://mlwi.magix.net/bg/index.htm)
+- [Backgammon Variants](https://www.bkgm.com/variants/)
+- [History of Chess](http://history.chess.free.fr/)
+- [Card Game Bucket List 100](https://bucketlistjourney.net/card-game-list/)
+- [The 150+ Best Board Games of All Time](https://www.ranker.com/crowdranked-list/the-best-board-games-of-all-time)
+- [What are your Top 100 board games? ](https://www.theboardgamefamily.com/2013/10/your-top-100-board-games/)
+- [zillionsofgames @ wiki](https://w.atwiki.jp/zillionsofgames/)
+- [中将棋・古将棋・変則将棋総合スレッド Wiki](https://w.atwiki.jp/shogi-variants/)
+- [「中将棋・古将棋・変則将棋 総合スレ」まとめ Wiki](https://wikiwiki.jp/shogivariant/)
+- [アブストラクトゲーム博物館](https://www.nakajim.net/index.php)
+- [伝統ゲームの部屋](https://www.asahi-net.or.jp/~rp9h-tkhs/dentou.htm)
+- [Cambodian Chess](http://homepage.eircom.net/~reidr1/Cambodian.htm)
