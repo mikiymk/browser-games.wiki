@@ -1,4 +1,6 @@
-# 名前: 三目並べ、まるばつゲーム、Tic-tac-toe、Noughts and crosses、Xs and Os
+# 三目並べ
+
+別の名前: まるばつゲーム、Tic-tac-toe、Noughts and crosses、Xs and Os
 
 - [Wikipedia:en:Tic-tac-toe](https://en.wikipedia.org/wiki/Tic-tac-toe)
 - [Wikipedia:ja:三目並べ](https://ja.wikipedia.org/wiki/%E4%B8%89%E7%9B%AE%E4%B8%A6%E3%81%B9)
