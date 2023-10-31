@@ -1,4 +1,4 @@
-名前: 三目並べ、まるばつゲーム、Tic-tac-toe、Noughts and crosses、Xs and Os
+# 名前: 三目並べ、まるばつゲーム、Tic-tac-toe、Noughts and crosses、Xs and Os
 
 - [Wikipedia:en:Tic-tac-toe](https://en.wikipedia.org/wiki/Tic-tac-toe)
 - [Wikipedia:ja:三目並べ](https://ja.wikipedia.org/wiki/%E4%B8%89%E7%9B%AE%E4%B8%A6%E3%81%B9)
@@ -12,8 +12,19 @@
 
 マルとバツが交互にマスに一つずつマークを書いて、自分のマークを縦・横・斜めに3つ並べることを目指す。
 
+## ゲームの進行
+
 - プレイヤーは何も書いていないマスを選んで、自分のマークを書く。
+
+## ゲームの終了
+
 - 縦・横・斜めのどれかに同じマークが3つ並んだ場合、そのマークのプレイヤーが勝ちになる。
 - どちらかのプレイヤーが勝ちになる前にすべてのマスにマークが書かれた場合、引き分けになる。
 
-# 三目並べの変種
+# 変種
+
+- 五目並べ
+- 六目並べ
+- 連珠
+- 重力四目並べ
+- M,N,Kゲーム
