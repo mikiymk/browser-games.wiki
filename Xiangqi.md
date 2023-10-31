@@ -3,7 +3,7 @@
 別の名前: 象棋、Xiangqi、中國象棋、西洋棋、Chinese chess、Elephant chess
 
 - [Wikipedia:ja:シャンチー](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%81%E3%83%BC)
-- [Wikipedia:zh:象棋](https://zh.wikipedia.org/wiki/%E8%B1%A1%E6%A3%8B)
+- [Wikipedia:zh:象棋](https://zh.wikipedia.org/wiki/zh-hk/%E8%B1%A1%E6%A3%8B)
 - [Wikipedia:en:Xiangqi](https://en.wikipedia.org/wiki/Xiangqi)
 
 # 使用する道具
@@ -54,6 +54,10 @@
 - 河界を渡ることができない。
 
 ### 馬・傌
+
+- 縦・横に1マス、斜めに1マスずつ移動できる。 (馬行日)
+  駒を飛び越えることはできない。 (蹩馬腿、撬馬腳)
+
 ### 車・俥
 ### 砲・炮
 ### 卒・兵
