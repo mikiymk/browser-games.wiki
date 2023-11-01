@@ -3,7 +3,7 @@
 別の名前: 象棋、Xiangqi、中國象棋、西洋棋、Chinese chess、Elephant chess
 
 - [Wikipedia:ja:シャンチー](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%81%E3%83%BC)
-- [Wikipedia:zh:象棋](https://zh.wikipedia.org/zh-tw/象棋)
+- [Wikipedia:zh:象棋](https://zh.wikipedia.org/象棋)
 - [Wikipedia:en:Xiangqi](https://en.wikipedia.org/wiki/Xiangqi)
 
 # 使用する道具
