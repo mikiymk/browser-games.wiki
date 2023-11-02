@@ -3,7 +3,7 @@
 - [ナイトツアー](Knight's-tour)
 - [上海](Shanghai)
 - [四川省](Shisen-Sho)
-- [15 パズル](15-Puzzle)
+- [15パズル](15-Puzzle)
 - [ペグ・ソリティア](Peg-solitaire)
 
 # 二人対戦ボードゲーム
