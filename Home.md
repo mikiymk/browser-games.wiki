@@ -54,3 +54,7 @@ js-html-game wiki へようこそ!
 - [アブストラクトゲーム博物館](https://www.nakajim.net/index.php)
 - [伝統ゲームの部屋](https://www.asahi-net.or.jp/~rp9h-tkhs/dentou.htm)
 - [Cambodian Chess](http://homepage.eircom.net/~reidr1/Cambodian.htm)
+
+#
+
+- 世界の将棋 改訂版 古代から現代まで
