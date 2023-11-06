@@ -1,6 +1,6 @@
 # チャンギ
 
-別の名前: 將棋、Janggi
+別の名前: 將棋、Janggi、朝鮮将棋、韓国将棋
 
 - [Wikipedia:ja:チャンギ](https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%B3%E3%82%AE)
 - [Wikipedia:en:Janggi](https://en.wikipedia.org/wiki/Janggi)
