@@ -1,6 +1,6 @@
 # シットゥイン
 
-別の名前: Sittuyin
+別の名前: Sittuyin、Burmese chess、စစ်တုရင်
 
 - [Wikipedia:ja:シットゥイン](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%83%E3%83%88%E3%82%A5%E3%82%A4%E3%83%B3)
 - [Wikipedia:en:Sittuyin](https://en.wikipedia.org/wiki/Sittuyin)
