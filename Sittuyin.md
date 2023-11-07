@@ -5,6 +5,8 @@
 - [Wikipedia:ja:シットゥイン](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%83%E3%83%88%E3%82%A5%E3%82%A4%E3%83%B3)
 - [Wikipedia:en:Sittuyin](https://en.wikipedia.org/wiki/Sittuyin)
 - [Wikipedia:my:မြန်မာ့ရိုးရာ စစ်တုရင်](https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%94%E1%80%BA%E1%80%99%E1%80%AC%E1%80%B7%E1%80%9B%E1%80%AD%E1%80%AF%E1%80%B8%E1%80%9B%E1%80%AC_%E1%80%85%E1%80%85%E1%80%BA%E1%80%90%E1%80%AF%E1%80%9B%E1%80%84%E1%80%BA)
+- [Ancient Chess:How to Play Sittuyin](https://www.ancientchess.com/page/play-sittuyin.htm)
+http://www.chessvariants.org/oriental.dir/burmese.html
 
 # 使用する道具
 
@@ -79,17 +81,16 @@
 
 ## 特殊なルール
 
-- 特殊なルールを書く。
+- 合法的な手がない状態にすることはできない。
 
 # 用語
-
-- ルール説明に便利な用語とその説明を書く。
 
 # 変種
 
 ## ローカルルール
 
-- ゲームを大きく変えないもの
+- 合法的な手がない場合、そのプレイヤーが負けになる。
+- 駒を配置した後、相手の配置を見て配置を直すことができる。
 
 ## 変則ルール
 
