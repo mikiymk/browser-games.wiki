@@ -6,7 +6,7 @@
 - [Wikipedia:en:Sittuyin](https://en.wikipedia.org/wiki/Sittuyin)
 - [Wikipedia:my:မြန်မာ့ရိုးရာ စစ်တုရင်](https://my.wikipedia.org/wiki/%E1%80%99%E1%80%BC%E1%80%94%E1%80%BA%E1%80%99%E1%80%AC%E1%80%B7%E1%80%9B%E1%80%AD%E1%80%AF%E1%80%B8%E1%80%9B%E1%80%AC_%E1%80%85%E1%80%85%E1%80%BA%E1%80%90%E1%80%AF%E1%80%9B%E1%80%84%E1%80%BA)
 - [Ancient Chess:How to Play Sittuyin](https://www.ancientchess.com/page/play-sittuyin.htm)
-http://www.chessvariants.org/oriental.dir/burmese.html
+- [Chess Variants:Burmese Chess](http://www.chessvariants.org/oriental.dir/burmese.html)
 
 # 使用する道具
 
