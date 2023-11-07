@@ -18,7 +18,7 @@
   - [将棋 (日本将棋)](Shogi)
   - [シャンチー (中国象棋)](Xiangqi)
   - [チャンギ (韓国将棋)](Janggi)
-  - [シットゥイン](Sittuyin)
+  - [シットゥイン (ミャンマー・チェス)](Sittuyin)
   - [マークルック](Makruk)
     - [オーク・チャトラング](Ouk-Chaktrang)
     - [カー・オーク](Kar-Ouk) (Ka Ok)
