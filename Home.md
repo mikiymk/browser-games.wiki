@@ -39,6 +39,7 @@ js-html-game wiki へようこそ!
 - [Ways to Play](https://games.porg.es/)
 - [Board and Pieces](https://sites.google.com/site/boardandpieces/home)
 - [Zillions of Games](https://www.zillions-of-games.com/games/index.html)
+- [世界遊戯博物館](https://sekaiyugi.com/)
 - [Chaturanga Family](https://chrisbogert.wixsite.com/chaturanga-family)
 - [Chess Variants:アルファベット順索引](https://www.chessvariants.com/alphabet.html)
 - [Shogi Valiants](http://www.shogi.net/variants/variants.html)
