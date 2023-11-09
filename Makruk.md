@@ -1,9 +1,10 @@
 # マークルック
 
-別の名前: 
+別の名前: マックルック、Makruk、Thai chess、หมากรุก
 
 - [Wikipedia:ja:マークルック](https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%AB%E3%83%83%E3%82%AF)
 - [Wikipedia:en:Makruk](https://en.wikipedia.org/wiki/Makruk)
+- [Wikipedia:th:หมากรุกไทย](https://th.wikipedia.org/wiki/%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%81%E0%B9%84%E0%B8%97%E0%B8%A2)
 
 
 # 使用する道具
