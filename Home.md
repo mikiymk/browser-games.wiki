@@ -39,7 +39,7 @@ js-html-game wiki へようこそ!
 - [Ways to Play](https://games.porg.es/)
 - [Board and Pieces](https://sites.google.com/site/boardandpieces/home)
 - [Zillions of Games](https://www.zillions-of-games.com/games/index.html)
-- [世界遊戯博物館](https://sekaiyugi.com/)
+- [世界遊戯博物館](https://sekaiyugi.com/) <br/>
 - [Chaturanga Family](https://chrisbogert.wixsite.com/chaturanga-family)
 - [Chess Variants:アルファベット順索引](https://www.chessvariants.com/alphabet.html)
 - [Shogi Valiants](http://www.shogi.net/variants/variants.html)
@@ -56,6 +56,19 @@ js-html-game wiki へようこそ!
 - [伝統ゲームの部屋](https://www.asahi-net.or.jp/~rp9h-tkhs/dentou.htm)
 - [Cambodian Chess](http://homepage.eircom.net/~reidr1/Cambodian.htm)
 
-#
+# プレイできるWebサイト
+
+- [Chess.com](https://www.chess.com/) <br />
+  チェスといくつかのバリアント
+- [Cardgames.io](https://cardgames.io/) <br />
+  クラシックなカードゲームとボードゲーム
+- [Math is fun: Math Games](https://www.mathsisfun.com/games/index.html) <br />
+  戦略ゲーム
+- [NeoK12](https://www.neok12.com/) <br />
+  子供用ボードゲーム
+- [Games For The Brain](https://webgamesonline.com/) <br />
+  頭脳ゲーム
+
+# 本
 
 - 世界の将棋 改訂版 古代から現代まで
