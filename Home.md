@@ -58,21 +58,21 @@ js-html-game wiki へようこそ!
 
 # プレイできるWebサイト
 
-- [Chess.com](https://www.chess.com/) <br />
+- [Chess.com](https://www.chess.com/)
   チェスといくつかのバリアント
-- [Cardgames.io](https://cardgames.io/) <br />
-  クラシックなカードゲームとボードゲーム
-- [Math is fun: Math Games](https://www.mathsisfun.com/games/index.html) <br />
+- [Cardgames.io](https://cardgames.io/)
+  カードゲームとボードゲーム
+- [Math is fun: Math Games](https://www.mathsisfun.com/games/index.html)
   戦略ゲーム
-- [NeoK12](https://www.neok12.com/) <br />
+- [NeoK12](https://www.neok12.com/)
   子供用ボードゲーム
-- [Games For The Brain](https://webgamesonline.com/) <br />
+- [Games For The Brain](https://webgamesonline.com/)
   頭脳ゲーム
-- [Cool math Games](https://www.coolmathgames.com/) <br />
+- [Cool math Games](https://www.coolmathgames.com/)
   数学ゲーム
-- [Solitaire Paradice](https://www.solitaireparadise.com/) <br />
+- [Solitaire Paradice](https://www.solitaireparadise.com/)
   一人用ゲーム
-- [Online solo games](https://www.onlinesologames.com/) <br />
+- [Online solo games](https://www.onlinesologames.com/)
   一人用ゲーム
 
 # 本
