@@ -62,7 +62,7 @@ js-html-game wiki へようこそ!
   チェスといくつかのバリアント
 - [Cardgames.io](https://cardgames.io/)
   カードゲームとボードゲーム
-- [Math is fun: Math Games](https://www.mathsisfun.com/games/index.html)
+- [Math is fun](https://www.mathsisfun.com/)
   戦略ゲーム
 - [NeoK12](https://www.neok12.com/)
   子供用ボードゲーム
@@ -74,6 +74,10 @@ js-html-game wiki へようこそ!
   一人用ゲーム
 - [Online solo games](https://www.onlinesologames.com/)
   一人用ゲーム
+- [Solitaire.org](https://www.solitaire.org/)
+  一人用ゲーム
+- [Primary Games](https://www.primarygames.com/)
+  ボードゲーム、カードゲーム、その他オリジナルゲーム
 
 # 本
 
