@@ -68,6 +68,12 @@ js-html-game wiki へようこそ!
   子供用ボードゲーム
 - [Games For The Brain](https://webgamesonline.com/) <br />
   頭脳ゲーム
+- [Cool math Games](https://www.coolmathgames.com/) <br />
+  数学ゲーム
+- [Solitaire Paradice](https://www.solitaireparadise.com/) <br />
+  一人用ゲーム
+- [Online solo games](https://www.onlinesologames.com/) <br />
+  一人用ゲーム
 
 # 本
 
