@@ -78,6 +78,10 @@ js-html-game wiki へようこそ!
   一人用ゲーム
 - [Primary Games](https://www.primarygames.com/)
   ボードゲーム、カードゲーム、その他オリジナルゲーム
+- [lishogi.com](https://lishogi.org/)
+  将棋と変則将棋
+- [PlayOK](https://www.playok.com/)
+  ボードゲームとカードゲーム、オンライン対戦のみ
 
 # 本
 
