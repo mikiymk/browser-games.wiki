@@ -29,7 +29,6 @@
 - [シャトランジ](Shatranj)
 
 - チャトランガ
-
   - マークルック
     - [オーク・チャトラング](Ouk-Chaktrang)
     - [カー・オーク](Kar-Ouk) (Ka Ok)
@@ -52,7 +51,6 @@
     - [ミン・レイク・チャン](Min-Rek-Chanh)
   - [サマンシー](Samantsy)
   - [シャタル](Shatar)
-
 - 将棋
   [小将棋](Sho-shogi)
   [平安将棋](Heian-shogi)
@@ -125,7 +123,6 @@
 - [アゴーン](Agon)
 - [キャメロット](Camelot)
 - [アルキルケ](Alquerque)
-
   - [アドゥゴ](Adugo)
   - [アイヤワスタニ](Aiyawatstani)
   - [トゥクヴナウォピ](Tukvnanawopi)
@@ -179,7 +176,6 @@
   - [トルコ・チェッカー](Turkish-draughts) (Dama)
   - [ザマ](Zamma)
   - [二十四子抓王倫](Capture-Wang-Lun)
-
 - Fanorona
 - Tafl
   - Alea evangelii
