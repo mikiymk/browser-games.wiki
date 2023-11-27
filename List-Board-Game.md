@@ -25,6 +25,7 @@
 ## 昔のチェス
 
 - [チャトランガ](Chaturanga)
+- [チャトラジ](Chaturaji)
 - [シャトランジ](Shatranj)
 
 - チャトランガ
@@ -32,8 +33,6 @@
   - マークルック
     - [オーク・チャトラング](Ouk-Chaktrang)
     - [カー・オーク](Kar-Ouk) (Ka Ok)
-  - [チャトランガ](Chaturanga)
-  - [チャトラジ](Chaturaji)
   - [運び屋チェス](Courier-chess)
   - [グラント・エースドレックス](Grant-Acedrex)
   - [ヒャーシャタル](Hiashatar)
