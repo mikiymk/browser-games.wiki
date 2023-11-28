@@ -55,6 +55,7 @@ js-html-game wiki へようこそ!
 - [アブストラクトゲーム博物館](https://www.nakajim.net/index.php)
 - [伝統ゲームの部屋](https://www.asahi-net.or.jp/~rp9h-tkhs/dentou.htm)
 - [Cambodian Chess](http://homepage.eircom.net/~reidr1/Cambodian.htm)
+- [Cyningstan](http://www.cyningstan.com/)
 
 # プレイできるWebサイト
 
@@ -82,6 +83,10 @@ js-html-game wiki へようこそ!
   将棋と変則将棋
 - [PlayOK](https://www.playok.com/)
   ボードゲームとカードゲーム、オンライン対戦のみ
+- https://www.playonlinedicegames.com/
+  サイコロを使ったゲーム
+- https://www.onlinedominogames.com/
+  ドミノゲーム
 
 # 本
 
