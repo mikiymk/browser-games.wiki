@@ -7,6 +7,7 @@
 - [Wikipedia:ja チャトラジ](https://ja.m.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%88%E3%83%A9%E3%82%B8)
 - [Wikipedia:en Chaturaji](https://en.wikipedia.org/wiki/Chaturaji)
 - http://www.chessvariants.org/historic.dir/chaturang4.html
+- https://www.chessvariants.com/rules/chaturanga-four-kings-double-mate
 - http://history.chess.free.fr/chaturanga.htm
 
 # 使用する道具
@@ -85,3 +86,12 @@
 - 歩兵が最も奥のマスに移動した時、別の駒に変化する。
 - 変化先の駒の種類は到達したマスのランク・ファイルによって決定する。
 - 初期配置で船・馬・戦車・王のあった列に到達した場合、船・馬・戦車・王に変化する。
+
+## ボート・トライアンフ
+
+四つの船が四角形に集まった時、最後の船を動かしたプレイヤーが他の三つの船を捕らえることができる。
+
+# 変種
+
+- 駒のポイント
+  - 歩兵
