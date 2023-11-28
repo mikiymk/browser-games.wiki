@@ -4,12 +4,6 @@
 
 タグ: **4人プレイ** **ボードゲーム**
 
-- [Wikipedia:ja チャトラジ](https://ja.m.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%88%E3%83%A9%E3%82%B8)
-- [Wikipedia:en Chaturaji](https://en.wikipedia.org/wiki/Chaturaji)
-- http://www.chessvariants.org/historic.dir/chaturang4.html
-- https://www.chessvariants.com/rules/chaturanga-four-kings-double-mate
-- http://history.chess.free.fr/chaturanga.htm
-
 # 使用する道具
 
 - チャトラジ盤 8×8
@@ -95,3 +89,14 @@
 
 - 駒のポイント
   - 歩兵
+
+# 外部Webページ
+
+- [Wikipedia:ja チャトラジ][w:ja:チャトラジ]
+- [Wikipedia:en Chaturaji][w:en:Chaturaji]
+- http://www.chessvariants.org/historic.dir/chaturang4.html
+- https://www.chessvariants.com/rules/chaturanga-four-kings-double-mate
+- http://history.chess.free.fr/chaturanga.htm
+
+[w:ja:チャトラジ]: https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%88%E3%83%A9%E3%82%B8
+[w:en:Chaturaji]: https://en.wikipedia.org/wiki/Chaturaji
