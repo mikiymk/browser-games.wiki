@@ -66,14 +66,16 @@
 - 駒を取る場合、斜め前に1マスずつ移動できる。
 - 最も奥のマスに移動した時、プロモーションをする。
 
-## サイコロのルール
+## サイコロ
 
 2から5の出る棒サイコロを振って、出た目によって動かす駒の種類を決める。
 
-- 2 - 船
-- 3 - 馬
-- 4 - 戦車
-- 5 - 王・歩兵
+| サイコロの目 | 動かす駒 |
+| --- | --- |
+| 2 | 船 |
+| 3 | 馬 |
+| 4 | 戦車 |
+| 5 | 王・歩兵 |
 
 ## プロモーション
 
@@ -88,7 +90,14 @@
 # 変種
 
 - 駒のポイント
-  - 歩兵
+  相手の駒を取ると、駒の種類に応じてポイントを獲得できる。
+  | 駒 | ポイント |
+  | --- | --- |
+  | 歩兵 | 1 |
+  | 船 | 2 |
+  | 馬 | 3 |
+  | 戦車 | 4 |
+  | 王 | 5 |
 
 # 外部Webページ
 
@@ -97,6 +106,14 @@
 - http://www.chessvariants.org/historic.dir/chaturang4.html
 - https://www.chessvariants.com/rules/chaturanga-four-kings-double-mate
 - http://history.chess.free.fr/chaturanga.htm
+
+Here is a simple footnote[^1].
+
+A footnote can also have multiple lines[^2].
+
+[^1]: My reference.
+[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
+  This is a second line.
 
 [w:ja:チャトラジ]: https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%88%E3%83%A9%E3%82%B8
 [w:en:Chaturaji]: https://en.wikipedia.org/wiki/Chaturaji
