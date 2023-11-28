@@ -107,13 +107,5 @@
 - https://www.chessvariants.com/rules/chaturanga-four-kings-double-mate
 - http://history.chess.free.fr/chaturanga.htm
 
-Here is a simple footnote[^1].
-
-A footnote can also have multiple lines[^2].
-
-[^1]: My reference.
-[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
-  This is a second line.
-
 [w:ja:チャトラジ]: https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%88%E3%83%A9%E3%82%B8
 [w:en:Chaturaji]: https://en.wikipedia.org/wiki/Chaturaji
