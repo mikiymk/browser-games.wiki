@@ -81,7 +81,10 @@
 
 - 歩兵が最も奥のマスに移動した時、別の駒に変化する。
 - 変化先の駒の種類は到達したマスのランク・ファイルによって決定する。
-- 初期配置で船・馬・戦車・王のあった列に到達した場合、船・馬・戦車・王に変化する。
+  - 縦に進む場合はa、hファイル、横に進む場合は1、8ランクに到達した場合、船に変化する。
+  - 縦に進む場合はb、gファイル、横に進む場合は2、7ランクに到達した場合、馬に変化する。
+  - 縦に進む場合はc、fファイル、横に進む場合は3、6ランクに到達した場合、象に変化する。
+  - 縦に進む場合はd、eファイル、横に進む場合は4、5ランクに到達した場合、王に変化する。
 
 ## ボート・トライアンフ
 
@@ -98,14 +101,19 @@
   | 馬 | 3 |
   | 戦車 | 4 |
   | 王 | 5 |
+- 王が取られると移動ができなくなる。
+- 賭け金
 
 # 外部Webページ
 
-- [Wikipedia:ja チャトラジ][w:ja:チャトラジ]
-- [Wikipedia:en Chaturaji][w:en:Chaturaji]
-- http://www.chessvariants.org/historic.dir/chaturang4.html
-- https://www.chessvariants.com/rules/chaturanga-four-kings-double-mate
-- http://history.chess.free.fr/chaturanga.htm
+- [Wikipedia:ja チャトラジ][w:ja]
+- [Wikipedia:en Chaturaji][w:en]
+- [Chess Variant 4人プレイヤー用チャトランガ][cv:1]
+- [Chess Variant チャトランガ-4キング-2メイト][cv:2]
+- [History of Chess 4人プレイヤーチャトランガ a.k.a チャトラジ][h:1]
 
-[w:ja:チャトラジ]: https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%88%E3%83%A9%E3%82%B8
-[w:en:Chaturaji]: https://en.wikipedia.org/wiki/Chaturaji
+[w:ja]: https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%88%E3%83%A9%E3%82%B8
+[w:en]: https://en.wikipedia.org/wiki/Chaturaji
+[cv:1]: http://www.chessvariants.org/historic.dir/chaturang4.html
+[cv:2]: https://www.chessvariants.com/rules/chaturanga-four-kings-double-mate
+[h:1]: http://history.chess.free.fr/chaturanga.htm
