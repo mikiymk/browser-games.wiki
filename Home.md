@@ -83,7 +83,7 @@ js-html-game wiki へようこそ!
   将棋と変則将棋
 - [PlayOK](https://www.playok.com/)
   ボードゲームとカードゲーム、オンライン対戦のみ
-- [Online Dice Games](https://www.playonlinedicegames.com)/
+- [Online Dice Games](https://www.playonlinedicegames.com/)
   サイコロを使ったゲーム
 - [Online Domino Games](https://www.onlinedominogames.com/)
   ドミノゲーム
