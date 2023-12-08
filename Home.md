@@ -90,4 +90,5 @@ js-html-game wiki へようこそ!
 
 # 本
 
+- H. J. R. Murray *A History of Chess*
 - 世界の将棋 改訂版 古代から現代まで
