@@ -28,6 +28,7 @@
 - [チャトラジ](Chaturaji)
 - [シャトランジ](Shatranj)
 - [運び屋チェス](Courier-chess)
+- [グラント・エースドレックス](Grant-Acedrex)
 
 ##
 
@@ -35,8 +36,6 @@
   - マークルック
     - [オーク・チャトラング](Ouk-Chaktrang)
     - [カー・オーク](Kar-Ouk) (Ka Ok)
-
-  - [グラント・エースドレックス](Grant-Acedrex)
   - [ヒャーシャタル](Hiashatar)
   - [廣象戱](Gwangsanghui)
   - [セヌテレジ](Senterej)
