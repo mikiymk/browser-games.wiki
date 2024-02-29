@@ -121,3 +121,15 @@
 初期状態でクイーンに近い位置のルークがいる列がaファイル、キングに近い位置のルークがいる列がhファイル。
 
 # 変種
+
+# 外部Webページ
+
+- [英語版Wikipedia Chess][w:en]
+- [日本語版Wikipedia チェス][w:ja]
+- [Chess Variant チェス][cv:1]
+- [History of Chess ヨーロッパのチェス][hc:1]
+
+[w:en]: https://en.m.wikipedia.org/wiki/Chess
+[w:ja]: https://ja.m.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B9
+[cv:1]: https://www.chessvariants.com/d.chess/chess.html
+[hc:1]: http://history.chess.free.fr/european.htm
