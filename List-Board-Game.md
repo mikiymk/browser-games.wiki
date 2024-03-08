@@ -28,6 +28,8 @@
 - [チャンギ (韓国将棋)](Janggi)
 - [シットゥイン (ミャンマー将棋)](Sittuyin)
 - [マークルック (タイ将棋)](Makruk)
+- シャタル
+  - [ヒャーシャタル (護衛モンゴル将棋)](Hiashatar)
 
 ## 昔のチェス
 
@@ -43,7 +45,6 @@
   - マークルック
     - [オーク・チャトラング](Ouk-Chaktrang)
     - [カー・オーク](Kar-Ouk) (Ka Ok)
-  - [ヒャーシャタル](Hiashatar)
   - [廣象戱](Gwangsanghui)
   - [セヌテレジ](Senterej)
   - [ショート・アサイズ](Short-assize)
