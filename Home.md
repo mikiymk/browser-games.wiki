@@ -6,6 +6,7 @@ js-html-game wiki へようこそ!
 - [紙とペンのゲーム](List-Paper-and-Pencil-Game)
 - [ビデオゲーム](List-Video-Game)
 - [用語](List-Term)
+- [リンク集](List-Link)
 
 # リンク
 
