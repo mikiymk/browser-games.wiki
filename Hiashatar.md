@@ -92,7 +92,7 @@
 
 # 外部Webページ
 
-- [Wikipedia:en Hiashatar][w:en]
+- [Wikipedia:en Shatar#Hiashatar][w:en]
 - [Wikipedia:ja ヒャーシャタル][w:ja]
 - [Chess Variant ヒャーシャタル][cv:1]
 - [History of Chess ヒャーシャタル モンゴルの10進チェス][hc:1]
