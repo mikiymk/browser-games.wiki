@@ -84,5 +84,5 @@
 - [Wikipedia:ja シャタル](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%82%BF%E3%83%AB)
 - [Chess Variant シャタル](https://www.chessvariants.com/oriental.dir/shatar.html)
 - [History of Chess シャタル モンゴルのチェス](http://history.chess.free.fr/shatar.htm)
-- [Ancient Chess シャタル](https://ancientchess.com/page/play-shatar.htm)
-- [モンゴルチェス](http://history.chess.free.fr/mongeng.htm)
+- [Ancient Chess モンゴルのチェスの遊び方](https://ancientchess.com/page/play-shatar.htm)
+- [モンゴルのチェス](http://history.chess.free.fr/mongeng.htm)
