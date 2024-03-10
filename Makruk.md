@@ -112,4 +112,4 @@
 - [Wikipedia:th หมากรุกไทย](https://th.wikipedia.org/wiki/%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%81%E0%B9%84%E0%B8%97%E0%B8%A2)
 - [Chess Variant マークルック](https://www.chessvariants.com/oriental.dir/thai.html)
 - [History of Chess オク・チャトラン(カンボジアのチェス)とマークルック(タイのチェス)](http://history.chess.free.fr/shatar.htm)
-- [Ancient Chess シャタル](https://ancientchess.com/page/play-makruk.htm)
+- [Ancient Chess マークルック](https://ancientchess.com/page/play-makruk.htm)
