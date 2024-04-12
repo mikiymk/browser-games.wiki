@@ -1,13 +1,15 @@
-# リンク
+# ウィキペディア
 
-- [Wikipedia:en:Category:Abstract strategy games](https://en.wikipedia.org/wiki/Category:Abstract_strategy_games)
-- [Wikipedia:en:Category:Board games](https://en.wikipedia.org/wiki/Category:Board_games)
-- [Wikipedia:en:Category:Card games](https://en.wikipedia.org/wiki/Category:Card_games)
-- [Wikipedia:en:Category:Dice games](https://en.wikipedia.org/wiki/Category:Dice_games)
-- [Wikipedia:en:Category:Logic puzzles](https://en.wikipedia.org/wiki/Category:Logic_puzzles)
-- [Wikipedia:en:Category:Marble games](https://en.wikipedia.org/wiki/Category:Marble_games)
-- [Wikipedia:en:Category:Paper-and-pencil games](https://en.wikipedia.org/wiki/Category:Paper-and-pencil_games)
-- [Wikipedia:en:Category:Puzzles](https://en.wikipedia.org/wiki/Category:Puzzles)
+## 英語版ウィキペディア
+
+- [英語版ウィキペディア Category:Abstract strategy games](https://en.wikipedia.org/wiki/Category:Abstract_strategy_games)
+- [英語版ウィキペディア Category:Board games](https://en.wikipedia.org/wiki/Category:Board_games)
+- [英語版ウィキペディア Category:Card games](https://en.wikipedia.org/wiki/Category:Card_games)
+- [英語版ウィキペディア Category:Dice games](https://en.wikipedia.org/wiki/Category:Dice_games)
+- [英語版ウィキペディア Category:Logic puzzles](https://en.wikipedia.org/wiki/Category:Logic_puzzles)
+- [英語版ウィキペディア Category:Marble games](https://en.wikipedia.org/wiki/Category:Marble_games)
+- [英語版ウィキペディア Category:Paper-and-pencil games](https://en.wikipedia.org/wiki/Category:Paper-and-pencil_games)
+- [英語版ウィキペディア Category:Puzzles](https://en.wikipedia.org/wiki/Category:Puzzles)
 - [Wikipedia:en:Chess variant](https://en.wikipedia.org/wiki/Chess_variant)
 - [Wikipedia:en:List of abstract strategy games](https://en.wikipedia.org/wiki/List_of_abstract_strategy_games)
 - [Wikipedia:en:List of cross and circle games](https://en.wikipedia.org/wiki/List_of_cross_and_circle_games)
@@ -26,6 +28,9 @@
 - [Wikipedia:en:Shogi variant](https://en.wikipedia.org/wiki/Shogi_variant)
 - [Wikipedia:en:Tabletop game](https://en.wikipedia.org/wiki/Tabletop_game)
 - [Wikipedia:zh:中國象棋變體](https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%B1%A1%E6%A3%8B%E8%AE%8A%E9%AB%94)
+
+# 多くのゲームを紹介するページ
+
 - [BoardGameGeek](https://boardgamegeek.com/)
 - [Ways to Play](https://games.porg.es/)
 - [Board and Pieces](https://sites.google.com/site/boardandpieces/home)
