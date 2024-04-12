@@ -2,35 +2,37 @@
 
 ## 英語版ウィキペディア
 
-- [英語版ウィキペディア Category:Abstract strategy games](https://en.wikipedia.org/wiki/Category:Abstract_strategy_games)
-- [英語版ウィキペディア Category:Board games](https://en.wikipedia.org/wiki/Category:Board_games)
-- [英語版ウィキペディア Category:Card games](https://en.wikipedia.org/wiki/Category:Card_games)
-- [英語版ウィキペディア Category:Dice games](https://en.wikipedia.org/wiki/Category:Dice_games)
-- [英語版ウィキペディア Category:Logic puzzles](https://en.wikipedia.org/wiki/Category:Logic_puzzles)
-- [英語版ウィキペディア Category:Marble games](https://en.wikipedia.org/wiki/Category:Marble_games)
-- [英語版ウィキペディア Category:Paper-and-pencil games](https://en.wikipedia.org/wiki/Category:Paper-and-pencil_games)
-- [英語版ウィキペディア Category:Puzzles](https://en.wikipedia.org/wiki/Category:Puzzles)
-- [英語版ウィキペディア Chess variant](https://en.wikipedia.org/wiki/Chess_variant)
-- [英語版ウィキペディア List of abstract strategy games](https://en.wikipedia.org/wiki/List_of_abstract_strategy_games)
-- [英語版ウィキペディア List of cross and circle games](https://en.wikipedia.org/wiki/List_of_cross_and_circle_games)
-- [英語版ウィキペディア List of Janggi variants](https://en.wikipedia.org/wiki/List_of_Janggi_variants)
-- [英語版ウィキペディア List of mancala games](https://en.wikipedia.org/wiki/List_of_mancala_games)
-- [英語版ウィキペディア List of patience games](https://en.wikipedia.org/wiki/List_of_patience_games)
-- [英語版ウィキペディア List of puzzle topics](https://en.wikipedia.org/wiki/List_of_puzzle_topics)
-- [英語版ウィキペディア List of puzzle video games](https://en.wikipedia.org/wiki/List_of_puzzle_video_games)
-- [英語版ウィキペディア List of Xiangqi variants](https://en.wikipedia.org/wiki/List_of_Xiangqi_variants)
-- [英語版ウィキペディア List of dice games](https://en.wikipedia.org/wiki/List_of_dice_games)
-- [英語版ウィキペディア List of domino games](https://en.wikipedia.org/wiki/List_of_domino_games)
-- [英語版ウィキペディア List of card games by number of cards](https://en.wikipedia.org/wiki/List_of_card_games_by_number_of_cards)
-- [英語版ウィキペディア List of traditional Japanese games](https://en.wikipedia.org/wiki/List_of_traditional_Japanese_games)
-- [英語版ウィキペディア List of Japanese board games](https://en.wikipedia.org/wiki/List_of_Japanese_board_games)
-- [英語版ウィキペディア List of trick-taking games](https://en.wikipedia.org/wiki/List_of_trick-taking_games)
-- [英語版ウィキペディア Shogi variant](https://en.wikipedia.org/wiki/Shogi_variant)
-- [英語版ウィキペディア Tabletop game](https://en.wikipedia.org/wiki/Tabletop_game)
+- [Category:Abstract strategy games](https://en.wikipedia.org/wiki/Category:Abstract_strategy_games)
+- [Category:Board games](https://en.wikipedia.org/wiki/Category:Board_games)
+- [Category:Card games](https://en.wikipedia.org/wiki/Category:Card_games)
+- [Category:Dice games](https://en.wikipedia.org/wiki/Category:Dice_games)
+- [Category:Logic puzzles](https://en.wikipedia.org/wiki/Category:Logic_puzzles)
+- [Category:Marble games](https://en.wikipedia.org/wiki/Category:Marble_games)
+- [Category:Paper-and-pencil games](https://en.wikipedia.org/wiki/Category:Paper-and-pencil_games)
+- [Category:Puzzles](https://en.wikipedia.org/wiki/Category:Puzzles)
+- [Chess variant](https://en.wikipedia.org/wiki/Chess_variant)
+- [List of abstract strategy games](https://en.wikipedia.org/wiki/List_of_abstract_strategy_games)
+- [List of cross and circle games](https://en.wikipedia.org/wiki/List_of_cross_and_circle_games)
+- [List of Janggi variants](https://en.wikipedia.org/wiki/List_of_Janggi_variants)
+- [List of mancala games](https://en.wikipedia.org/wiki/List_of_mancala_games)
+- [List of patience games](https://en.wikipedia.org/wiki/List_of_patience_games)
+- [List of puzzle topics](https://en.wikipedia.org/wiki/List_of_puzzle_topics)
+- [List of puzzle video games](https://en.wikipedia.org/wiki/List_of_puzzle_video_games)
+- [List of Xiangqi variants](https://en.wikipedia.org/wiki/List_of_Xiangqi_variants)
+- [List of dice games](https://en.wikipedia.org/wiki/List_of_dice_games)
+- [List of domino games](https://en.wikipedia.org/wiki/List_of_domino_games)
+- [List of card games by number of cards](https://en.wikipedia.org/wiki/List_of_card_games_by_number_of_cards)
+- [List of traditional Japanese games](https://en.wikipedia.org/wiki/List_of_traditional_Japanese_games)
+- [List of Japanese board games](https://en.wikipedia.org/wiki/List_of_Japanese_board_games)
+- [List of trick-taking games](https://en.wikipedia.org/wiki/List_of_trick-taking_games)
+- [Shogi variant](https://en.wikipedia.org/wiki/Shogi_variant)
+- [Tabletop game](https://en.wikipedia.org/wiki/Tabletop_game)
+
+## 日本語版ウィキペディア
 
 ## 中国語版ウィキペディア
 
-- [中国語版ウィキペディア 中國象棋變體](https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%B1%A1%E6%A3%8B%E8%AE%8A%E9%AB%94)
+- [中國象棋變體](https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%B1%A1%E6%A3%8B%E8%AE%8A%E9%AB%94)
 
 # 多くのゲームを紹介するページ
 
