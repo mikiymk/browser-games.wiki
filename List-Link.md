@@ -30,6 +30,13 @@
 
 ## 日本語版ウィキペディア
 
+- [将棋類の一覧](https://ja.wikipedia.org/wiki/%E5%B0%86%E6%A3%8B%E9%A1%9E%E3%81%AE%E4%B8%80%E8%A6%A7)
+- [シャンチー類の一覧](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%81%E3%83%BC%E9%A1%9E%E3%81%AE%E4%B8%80%E8%A6%A7)
+- [変則将棋](https://ja.wikipedia.org/wiki/%E5%A4%89%E5%89%87%E5%B0%86%E6%A3%8B)
+- [カードゲーム](https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0)
+- [トランプ](https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97)
+- [ボードゲーム](https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0)
+
 ## 中国語版ウィキペディア
 
 - [中國象棋變體](https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%B1%A1%E6%A3%8B%E8%AE%8A%E9%AB%94)
