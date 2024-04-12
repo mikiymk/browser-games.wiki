@@ -36,7 +36,6 @@
 - [カードゲーム](https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0)
 - [トランプ](https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97)
 - [ボードゲーム](https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0)
-
 - [Category:ボードゲーム](https://ja.wikipedia.org/wiki/Category:%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0)
 - [Category:カードゲーム](https://ja.wikipedia.org/wiki/Category:%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0)
 - [Category:頭脳ゲーム](https://ja.wikipedia.org/wiki/Category:%E9%A0%AD%E8%84%B3%E3%82%B2%E3%83%BC%E3%83%A0)
