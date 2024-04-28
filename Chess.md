@@ -10,14 +10,15 @@
 
 - チェス盤。
   8×8のマス目があり、黒と白の市松模様に塗られています。
+  <image src="https://github.com/mikiymk/js-html-game/blob/main/src/images/chess/board.svg" height="30" width="30" alt="" />
 - 駒。
   白と黒それぞれに6種、16個ずつあります。
-  - キング (king 王) × 1
-  - クイーン (queen 女王) × 1
-  - ルーク (rook 塔) × 2
-  - ビショップ (bishop 司祭) × 2
-  - ナイト (knight 騎士) × 2
-  - ポーン (pawn 歩兵) × 8
+  - <image src="https://github.com/mikiymk/js-html-game/blob/main/src/images/chess/king.svg" height="30" width="30" alt="" /> キング (king 王) × 1
+  - <image src="https://github.com/mikiymk/js-html-game/blob/main/src/images/chess/queen.svg" height="30" width="30" alt="" /> クイーン (queen 女王) × 1
+  - <image src="https://github.com/mikiymk/js-html-game/blob/main/src/images/chess/rook.svg" height="30" width="30" alt="" /> ルーク (rook 塔) × 2
+  - <image src="https://github.com/mikiymk/js-html-game/blob/main/src/images/chess/bishop.svg" height="30" width="30" alt="" /> ビショップ (bishop 司祭) × 2
+  - <image src="https://github.com/mikiymk/js-html-game/blob/main/src/images/chess/knight.svg" height="30" width="30" alt="" /> ナイト (knight 騎士) × 2
+  - <image src="https://github.com/mikiymk/js-html-game/blob/main/src/images/chess/pawn.svg" height="30" width="30" alt="" /> ポーン (pawn 歩兵) × 8
 
 # ルール
 
