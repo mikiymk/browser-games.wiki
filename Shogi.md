@@ -1,3 +1,5 @@
+[ホーム](Home) > [ボードゲーム](List-Board-Game) > 将棋
+
 # 将棋
 
 - [Wikipedia:ja:将棋](https://ja.wikipedia.org/wiki/%E5%B0%86%E6%A3%8B)
