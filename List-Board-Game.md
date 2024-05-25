@@ -41,11 +41,14 @@
 - [運び屋チェス](Courier-chess)
 - [グラント・エースドレックス](Grant-Acedrex)
 
-##
+## いま調べてる
+
+- [オーク・チャトラング](Ouk-Chaktrang)
+
+## これから調べる
 
 - チャトランガ
   - マークルック
-    - [オーク・チャトラング](Ouk-Chaktrang)
     - [カー・オーク](Kar-Ouk) (Ka Ok)
   - [廣象戱](Gwangsanghui)
   - [セヌテレジ](Senterej)
