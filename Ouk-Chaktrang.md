@@ -1,3 +1,22 @@
+# オク・チャトラン
+
+別の名前: オク・クメール、オク、ouk chaktrang、ouk khmer、ouk、Cambodian chess、អុកចត្រង、អុកខ្មែរ、អុក
+
+タグ: **2-Players** **Board** **Piece**
+
+# 使用する道具
+
+- オク・チャトラン盤。
+  8×8のマス目があります。
+- 駒。
+  白、黒それぞれに6種、16個ずつ、合計32個あります。
+  - クン (ស្ដេច s̥ṭec 王) × 1
+  - メット (เม็ด mét 種) × 1
+  - コーン (โคน koon 玉) × 2
+  - マー (ม้า máa 馬) × 2
+  - ルーア (เรือ rʉʉa 船) × 2
+  - ビア (เบี้ย bîia 貝) × 8
+
 # 外部Webページ
 
 - [Wikipedia:en Makruk#Cambodian chess](https://en.wikipedia.org/wiki/Makruk#Cambodian_chess)
