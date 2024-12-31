@@ -2,7 +2,7 @@
 
 # チェス
 
-別の名前: 西洋将棋、Chess
+名前: 西洋将棋、Chess
 
 タグ: `2人プレイ` `チェス系`
 
@@ -136,11 +136,11 @@ aファイルのルークとキャスリングをする場合、キングをcフ
 
 # 外部Webページ
 
-- Wikipedia [英語版][w:en] - [日本語版][w:ja]
-- Chess Variant [チェス][cv:1]
-- History of Chess [ヨーロッパのチェス][hc:1]
+- Wikipedia [英語版][w-en] - [日本語版][w-ja]
+- Chess Variant [チェス][cv-1]
+- History of Chess [ヨーロッパのチェス][hc-1]
 
-[w:en]: https://en.m.wikipedia.org/wiki/Chess
-[w:ja]: https://ja.m.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B9
-[cv:1]: https://www.chessvariants.com/d.chess/chess.html
-[hc:1]: http://history.chess.free.fr/european.htm
+[w-en]: https://en.m.wikipedia.org/wiki/Chess
+[w-ja]: https://ja.m.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B9
+[cv-1]: https://www.chessvariants.com/d.chess/chess.html
+[hc-1]: http://history.chess.free.fr/european.htm
