@@ -40,7 +40,6 @@
 
 ### キング
 
-- ![キングの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/king.svg)
 - 各プレイヤーが1つずつ持つ
 - 英語: king (王)
 - 縦・横・斜めに1マスずつ移動できる
@@ -48,7 +47,6 @@
 
 ### クイーン
 
-- ![クイーンの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/queen.svg)
 - 各プレイヤーが1つずつ持つ
 - 英語: queen (女王)
 - 縦・横・斜めに何マスでも移動できる
@@ -56,7 +54,6 @@
 
 ### ルーク
 
-- ![ルークの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/rook.svg)
 - 各プレイヤーが2つずつ持つ
 - 英語: rook (塔)
 - 縦・横に何マスでも移動できる
@@ -64,7 +61,6 @@
 
 ### ビショップ
 
-- ![ビショップの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/bishop.svg)
 - 各プレイヤーが2つずつ持つ
 - 英語: bishop (司祭)
 - 斜めに何マスでも移動できる
@@ -72,7 +68,6 @@
 
 ### ナイト
 
-- ![ナイトの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/knight.svg)
 - 各プレイヤーが2つずつ持つ
 - 英語: knight (騎士)
 - 縦に2マス、横に1マスの位置、または縦に1マス、横に2マスの位置に移動できる
@@ -81,7 +76,6 @@
 
 ### ポーン
 
-- ![ポーンの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/pawn.svg)
 - 各プレイヤーが8つずつ持つ
 - 英語: pawn (歩兵)
 - 相手の駒を取らない場合、前に1マスの位置に移動できる
