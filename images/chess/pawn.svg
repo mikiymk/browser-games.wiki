@@ -24,8 +24,8 @@
 
     <use href="#p" x="3" y="3" width="1" height="1" fill="white" stroke="black" />
 
-    <circle cx="3.5" cy="1.5" r="0.3" fill="coral" />
-    <circle cx="2.5" cy="2.5" r="0.3" fill="gray" />
-    <circle cx="3.5" cy="2.5" r="0.3" stroke="gray" stroke-width="0.1" />
-    <circle cx="4.5" cy="2.5" r="0.3" fill="gray" />
+    <circle cx="3.5" cy="1.5" r="0.3" fill="none" stroke="coral" stroke-width="0.1" />
+    <circle cx="2.5" cy="2.5" r="0.3" fill="seagreen" />
+    <circle cx="3.5" cy="2.5" r="0.3" fill="coral" />
+    <circle cx="4.5" cy="2.5" r="0.3" fill="seagreen" />
 </svg>
