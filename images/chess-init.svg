@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10" height="500" width="500">                                                                     
+    <symbol id="k" viewBox="0 0 60 60">
+        <path d="M15,55L20,25L40,25L45,55Z" />
+        <path d="M24,10L24,6L27,6L27,3L33,3L33,6L36,6L36,10Z" />
+        <path d="M20,25L15,10L45,10L40,25Z" />
+        <rect x="18" y="23" width="24" height="5" />
+        <rect x="10" y="52" width="40" height="5" />
+    </symbol>
+
+    <symbol id="q" viewBox="0 0 60 60">
+        <path d="M22,35L13,55L47,55L38,35Z" />
+        <path d="M22,15L20,13A10,6 0 0 1 40,13L38,15Z" />
+        <path d="M22,30L38,30L42,10L35,15L30,10L25,15L18,10Z" />
+        <circle cx="30" cy="5" r="2" />
+        <rect x="20" y="30" width="20" height="5" />
+        <rect x="10" y="52" width="40" height="5" />
+    </symbol>
+
+    <symbol id="r" viewBox="0 0 60 60">
+        <rect x="20" y="20" width="20" height="15" />
+        <path d="M20,35L40,35L45,55L15,55Z" />
+        <path d="M15,20L15,10L20,10L20,15L25,15L25,10L45,10L45,20Z" />
+        <rect x="17" y="33" width="26" height="5" />
+        <rect x="10" y="52" width="40" height="5" />
+    </symbol>
+
+    <symbol id="b" viewBox="0 0 60 60">
+        <rect x="22" y="45" width="16" height="7" />
+        <path d="M20,45A22,22 0 0 1 30,8A22,22 0 0 1 40,45Z" />
+        <path d="M39,13L30,22" />
+        <circle cx="30" cy="8" r="3" />
+        <rect x="10" y="52" width="40" height="5" />
+    </symbol>
+
+    <symbol id="n" viewBox="0 0 60 60">
+        <path d="M45,55L45,20A15,15 90 0 0 30,5L30,55Z" />
+        <path d="M40,55L40,20A10,10 135 0 0 23,13L17,19A5,5 180 0 0 17,29L25,29C25,40 15,40 15,55Z" />
+        <circle cx="27" cy="18" r="1" />
+        <rect x="10" y="52" width="40" height="5" />
+    </symbol>
+
+    <symbol id="p" viewBox="0 0 60 60">
+        <path d="M25,20L35,20L40,55L20,55Z" />
+        <circle cx="30" cy="20" r="10" />
+        <rect x="20" y="27" width="20" height="5" />
+        <rect x="10" y="52" width="40" height="5" />
+    </symbol>
+
+    <rect x="1" y="1" width="8" height="8" fill="white" stroke="black" stroke-width="0.1" />
+    <g fill="black" stroke="none">
+        <rect x="1" y="2" width="1" height="1" />
+        <rect x="1" y="4" width="1" height="1" />
+        <rect x="1" y="6" width="1" height="1" />
+        <rect x="1" y="8" width="1" height="1" />
+        <rect x="2" y="1" width="1" height="1" />
+        <rect x="2" y="3" width="1" height="1" />
+        <rect x="2" y="5" width="1" height="1" />
+        <rect x="2" y="7" width="1" height="1" />
+        <rect x="3" y="2" width="1" height="1" />
+        <rect x="3" y="4" width="1" height="1" />
+        <rect x="3" y="6" width="1" height="1" />
+        <rect x="3" y="8" width="1" height="1" />
+        <rect x="4" y="1" width="1" height="1" />
+        <rect x="4" y="3" width="1" height="1" />
+        <rect x="4" y="5" width="1" height="1" />
+        <rect x="4" y="7" width="1" height="1" />
+        <rect x="5" y="2" width="1" height="1" />
+        <rect x="5" y="4" width="1" height="1" />
+        <rect x="5" y="6" width="1" height="1" />
+        <rect x="5" y="8" width="1" height="1" />
+        <rect x="6" y="1" width="1" height="1" />
+        <rect x="6" y="3" width="1" height="1" />
+        <rect x="6" y="5" width="1" height="1" />
+        <rect x="6" y="7" width="1" height="1" />
+        <rect x="7" y="2" width="1" height="1" />
+        <rect x="7" y="4" width="1" height="1" />
+        <rect x="7" y="6" width="1" height="1" />
+        <rect x="7" y="8" width="1" height="1" />
+        <rect x="8" y="1" width="1" height="1" />
+        <rect x="8" y="3" width="1" height="1" />
+        <rect x="8" y="5" width="1" height="1" />
+        <rect x="8" y="7" width="1" height="1" />
+    </g>
+
+    <g fill="gray" stroke="black">
+        <use href="#r" x="1" y="1" width="1" height="1" />
+        <use href="#n" x="2" y="1" width="1" height="1" />
+        <use href="#b" x="3" y="1" width="1" height="1" />
+        <use href="#q" x="4" y="1" width="1" height="1" />
+        <use href="#k" x="5" y="1" width="1" height="1" />
+        <use href="#b" x="6" y="1" width="1" height="1" />
+        <use href="#n" x="7" y="1" width="1" height="1" />
+        <use href="#r" x="8" y="1" width="1" height="1" />
+        <use href="#p" x="1" y="2" width="1" height="1" />
+        <use href="#p" x="2" y="2" width="1" height="1" />
+        <use href="#p" x="3" y="2" width="1" height="1" />
+        <use href="#p" x="4" y="2" width="1" height="1" />
+        <use href="#p" x="5" y="2" width="1" height="1" />
+        <use href="#p" x="6" y="2" width="1" height="1" />
+        <use href="#p" x="7" y="2" width="1" height="1" />
+        <use href="#p" x="8" y="2" width="1" height="1" />
+    </g>
+
+    <g fill="white" stroke="black">
+        <use href="#r" x="1" y="8" width="1" height="1" />
+        <use href="#n" x="2" y="8" width="1" height="1" />
+        <use href="#b" x="3" y="8" width="1" height="1" />
+        <use href="#q" x="4" y="8" width="1" height="1" />
+        <use href="#k" x="5" y="8" width="1" height="1" />
+        <use href="#b" x="6" y="8" width="1" height="1" />
+        <use href="#n" x="7" y="8" width="1" height="1" />
+        <use href="#r" x="8" y="8" width="1" height="1" />
+        <use href="#p" x="1" y="7" width="1" height="1" />
+        <use href="#p" x="2" y="7" width="1" height="1" />
+        <use href="#p" x="3" y="7" width="1" height="1" />
+        <use href="#p" x="4" y="7" width="1" height="1" />
+        <use href="#p" x="5" y="7" width="1" height="1" />
+        <use href="#p" x="6" y="7" width="1" height="1" />
+        <use href="#p" x="7" y="7" width="1" height="1" />
+        <use href="#p" x="8" y="7" width="1" height="1" />
+    </g>
+</svg>
