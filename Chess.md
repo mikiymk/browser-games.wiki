@@ -45,12 +45,16 @@
 - 縦・横・斜めに1マスずつ移動できる
 - `ロイヤル駒`: この駒が次に取られるような移動はできない
 
+![キング](/mikiymk/browser-games/wiki/images/chess/king.svg)
+
 ### クイーン
 
 - 各プレイヤーが1つずつ持つ
 - 英語: queen (女王)
 - 縦・横・斜めに何マスでも移動できる
 - 他の駒を飛び越えて移動できない
+
+![クイーン](/mikiymk/browser-games/wiki/images/chess/queen.svg)
 
 ### ルーク
 
@@ -59,12 +63,16 @@
 - 縦・横に何マスでも移動できる
 - 他の駒を飛び越えて移動できない
 
+![ルーク](/mikiymk/browser-games/wiki/images/chess/rook.svg)
+
 ### ビショップ
 
 - 各プレイヤーが2つずつ持つ
 - 英語: bishop (司祭)
 - 斜めに何マスでも移動できる
 - 他の駒を飛び越えて移動できない
+
+![ビショップ](/mikiymk/browser-games/wiki/images/chess/bishop.svg)
 
 ### ナイト
 
@@ -73,6 +81,8 @@
 - 縦に2マス、横に1マスの位置、または縦に1マス、横に2マスの位置に移動できる
 - `(1,2)-Leaper`
 - 他の駒を飛び越えて移動できる
+
+![ナイト](/mikiymk/browser-games/wiki/images/chess/knight.svg)
 
 ### ポーン
 
@@ -84,9 +94,11 @@
 - 他の駒を飛び越えて移動できない
 - プロモーション: 最も奥の行に到達した時、クイーン・ルーク・ビショップ・ナイトからプレイヤーが選んだ駒に変化する
 
+![ポーン](/mikiymk/browser-games/wiki/images/chess/pawn.svg)
+
 ## 初期配置
 
-![initial board](/mikiymk/browser-games/wiki/images/chess-init.svg)
+![initial board](/mikiymk/browser-games/wiki/images/chess/init.svg)
 
 ## 特殊な駒の動かし方
 

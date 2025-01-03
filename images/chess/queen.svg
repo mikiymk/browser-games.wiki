@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 7" height="350" width="350">
+    <symbol id="q" viewBox="0 0 60 60">
+        <path d="M22,35L13,55L47,55L38,35Z" />
+        <path d="M22,15L20,13A10,6 0 0 1 40,13L38,15Z" />
+        <path d="M22,30L38,30L42,10L35,15L30,10L25,15L18,10Z" />
+        <circle cx="30" cy="5" r="2" />
+        <rect x="20" y="30" width="20" height="5" />
+        <rect x="10" y="52" width="40" height="5" />
+    </symbol>
+
+    <rect x="1" y="1" width="5" height="5" fill="white" stroke="black" stroke-width="0.1" />
+    <g fill="black" stroke="none">
+        <rect x="1" y="2" width="1" height="1" />
+        <rect x="1" y="4" width="1" height="1" />
+        <rect x="2" y="1" width="1" height="1" />
+        <rect x="2" y="3" width="1" height="1" />
+        <rect x="2" y="5" width="1" height="1" />
+        <rect x="3" y="2" width="1" height="1" />
+        <rect x="3" y="4" width="1" height="1" />
+        <rect x="4" y="1" width="1" height="1" />
+        <rect x="4" y="3" width="1" height="1" />
+        <rect x="4" y="5" width="1" height="1" />
+        <rect x="5" y="2" width="1" height="1" />
+        <rect x="5" y="4" width="1" height="1" />
+    </g>
+
+    <use href="#q" x="3" y="3" width="1" height="1" fill="white" stroke="black" />
+
+    <g fill="gray" transform="scale(0.1)">
+        <path d="M28,33 28,37 15,37 15,39 11,35 15,31 15,33" />
+        <path d="M42,33 42,37 55,37 55,39 59,35 55,31 55,33" />
+        <path d="M33,28 37,28 37,15 39,15 35,11 31,15 33,15" />
+        <path d="M33,42 37,42 37,55 39,55 35,59 31,55 33,55" />
+    </g>
+    <g fill="gray" transform="rotate(45,3.5,3.5) scale(0.1)">
+        <path d="M24,33 24,37 9,37 9,39 5,35 9,31 9,33" />
+        <path d="M46,33 46,37 61,37 61,39 65,35 61,31 61,33" />
+        <path d="M33,24 37,24 37,9 39,9 35,5 31,9 33,9" />
+        <path d="M33,46 37,46 37,61 39,61 35,65 31,61 33,61" />
+    </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 7" height="350" width="350">
+    <symbol id="r" viewBox="0 0 60 60">
+        <rect x="20" y="20" width="20" height="15" />
+        <path d="M20,35L40,35L45,55L15,55Z" />
+        <path d="M15,20L15,10L20,10L20,15L25,15L25,10L45,10L45,20Z" />
+        <rect x="17" y="33" width="26" height="5" />
+        <rect x="10" y="52" width="40" height="5" />
+    </symbol>
+
+    <rect x="1" y="1" width="5" height="5" fill="white" stroke="black" stroke-width="0.1" />
+    <g fill="black" stroke="none">
+        <rect x="1" y="2" width="1" height="1" />
+        <rect x="1" y="4" width="1" height="1" />
+        <rect x="2" y="1" width="1" height="1" />
+        <rect x="2" y="3" width="1" height="1" />
+        <rect x="2" y="5" width="1" height="1" />
+        <rect x="3" y="2" width="1" height="1" />
+        <rect x="3" y="4" width="1" height="1" />
+        <rect x="4" y="1" width="1" height="1" />
+        <rect x="4" y="3" width="1" height="1" />
+        <rect x="4" y="5" width="1" height="1" />
+        <rect x="5" y="2" width="1" height="1" />
+        <rect x="5" y="4" width="1" height="1" />
+    </g>
+
+    <use href="#r" x="3" y="3" width="1" height="1" fill="white" stroke="black" />
+
+    <g fill="gray" transform="scale(0.1)">
+        <path d="M28,33 28,37 15,37 15,39 11,35 15,31 15,33" />
+        <path d="M42,33 42,37 55,37 55,39 59,35 55,31 55,33" />
+        <path d="M33,28 37,28 37,15 39,15 35,11 31,15 33,15" />
+        <path d="M33,42 37,42 37,55 39,55 35,59 31,55 33,55" />
+    </g>
+</svg>
