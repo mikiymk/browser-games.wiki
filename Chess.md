@@ -86,7 +86,7 @@
 
 ## 初期配置
 
-// TODO: 初期配置のイラスト
+![_a](https://github.com/user-attachments/assets/6a1129f2-4eb1-4fd2-9cc7-e612a44dc262)
 
 ## 特殊な駒の動かし方
 
