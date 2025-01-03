@@ -1,6 +1,6 @@
-[ホーム](Home) > [ボードゲーム](List-Board-Game) > チェス
-
 # チェス
+
+[ホーム](Home) > [ボードゲーム](List-Board-Game) > チェス
 
 名前: 西洋将棋、Chess
 
@@ -9,7 +9,6 @@
 ## 使用する道具
 
 - 8×8のボード
-  <image src="/mikiymk/js-html-game/blob/main/src/images/chess/board.svg" height="30" width="30" alt="" />
 - 白と黒それぞれに6種16個ずつの駒
 
 ## ルール
@@ -41,7 +40,7 @@
 
 ### キング
 
-- <image src="/mikiymk/js-html-game/blob/main/src/images/chess/king.svg" height="30" width="30" alt="キングの駒のイラスト" />
+- ![キングの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/king.svg)
 - 各プレイヤーが1つずつ持つ
 - 英語: king (王)
 - 縦・横・斜めに1マスずつ移動できる
@@ -49,7 +48,7 @@
 
 ### クイーン
 
-- <image src="/mikiymk/js-html-game/blob/main/src/images/chess/queen.svg" height="30" width="30" alt="クイーンの駒のイラスト" />
+- ![クイーンの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/queen.svg)
 - 各プレイヤーが1つずつ持つ
 - 英語: queen (女王)
 - 縦・横・斜めに何マスでも移動できる
@@ -57,7 +56,7 @@
 
 ### ルーク
 
-- <image src="/mikiymk/js-html-game/blob/main/src/images/chess/rook.svg" height="30" width="30" alt="ルークの駒のイラスト" />
+- ![ルークの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/rook.svg)
 - 各プレイヤーが2つずつ持つ
 - 英語: rook (塔)
 - 縦・横に何マスでも移動できる
@@ -65,7 +64,7 @@
 
 ### ビショップ
 
-- <image src="/mikiymk/js-html-game/blob/main/src/images/chess/bishop.svg" height="30" width="30" alt="ビショップの駒のイラスト" />
+- ![ビショップの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/bishop.svg)
 - 各プレイヤーが2つずつ持つ
 - 英語: bishop (司祭)
 - 斜めに何マスでも移動できる
@@ -73,7 +72,7 @@
 
 ### ナイト
 
-- <image src="/mikiymk/js-html-game/blob/main/src/images/chess/knight.svg" height="30" width="30" alt="ナイトの駒のイラスト" />
+- ![ナイトの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/knight.svg)
 - 各プレイヤーが2つずつ持つ
 - 英語: knight (騎士)
 - 縦に2マス、横に1マスの位置、または縦に1マス、横に2マスの位置に移動できる
@@ -82,7 +81,7 @@
 
 ### ポーン
 
-- <image src="/mikiymk/js-html-game/blob/main/src/images/chess/pawn.svg" height="30" width="30" alt="ポーンの駒のイラスト" />
+- ![ポーンの駒](https://github.com/mikiymk/browser-games/blob/main/src/images/chess/pawn.svg)
 - 各プレイヤーが8つずつ持つ
 - 英語: pawn (歩兵)
 - 相手の駒を取らない場合、前に1マスの位置に移動できる
