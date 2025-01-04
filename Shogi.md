@@ -145,8 +145,11 @@
 - Wikipedia [英語版][w-en] - [日本語版][w-ja]
 - Chess Variant [将棋][cv-1]
 - History of Chess [将棋、日本のチェス][hc-1]
+- 日本将棋連盟 [トップページ][jsa-1] - [対局規則][jsa-2]
 
 [w-en]: https://en.wikipedia.org/wiki/Shogi
 [w-ja]: https://ja.wikipedia.org/wiki/%E5%B0%86%E6%A3%8B
 [cv-1]: https://www.chessvariants.com/shogi.html
 [hc-1]: http://history.chess.free.fr/shogi.htm
+[jsa-1]: https://www.shogi.or.jp/
+[jsa-2]: https://www.shogi.or.jp/match/taikyoku_rules/
