@@ -124,9 +124,12 @@
 - Wikipedia [英語版][w-en] - [日本語版][w-ja] - [韓国語版][w-ko]
 - Chess Variant [チャンギ][cv-1]
 - History of Chess [チャンギ、韓国のチェス][hc-1]
+- 韓国チャンギ協会 [トップページ][kja-1] - [東京支部][kja-2]
 
 [w-en]: https://en.wikipedia.org/wiki/Janggi
 [w-ja]: https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%B3%E3%82%AE
 [w-ko]: https://ko.wikipedia.org/wiki/%EC%9E%A5%EA%B8%B0
 [cv-1]: https://www.chessvariants.com/oriental.dir/koreanchess.html
 [hc-1]: http://history.chess.free.fr/changgi.htm
+[kja-1]: http://www.kja.or.kr/
+[kja-2]: https://janggijapan.wixsite.com/janggi-tokyo-branch
