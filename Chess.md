@@ -144,8 +144,11 @@ aファイルのルークとキャスリングをする場合、キングをcフ
 - Wikipedia [英語版][w-en] - [日本語版][w-ja]
 - Chess Variant [チェス][cv-1]
 - History of Chess [ヨーロッパのチェス][hc-1]
+- 国際チェス連盟 [トップページ][fide-1] - [ルール][fide-2]
 
 [w-en]: https://en.m.wikipedia.org/wiki/Chess
 [w-ja]: https://ja.m.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%82%B9
 [cv-1]: https://www.chessvariants.com/d.chess/chess.html
 [hc-1]: http://history.chess.free.fr/european.htm
+[fide-1]: https://www.fide.com/
+[fide-2]: https://handbook.fide.com/chapter/E012023
