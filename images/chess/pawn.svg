@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 7" height="350" width="350">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 7" height="150" width="150">
     <symbol id="p" viewBox="0 0 60 60">
         <path d="M25,20L35,20L40,55L20,55Z" />
         <circle cx="30" cy="20" r="10" />
