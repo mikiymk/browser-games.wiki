@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11 11" height="300" width="300">
+    <symbol id="w" viewBox="0 0 60 60">
+        <path d="M30,5L45,10L50,55L10,55L15,10Z" fill="none" stroke="black" />
+    </symbol>
+
+    <symbol id="os" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">王</text>
+    </symbol>
+
+    <symbol id="ts" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">玉</text>
+    </symbol>
+
+    <symbol id="hs" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">飛</text>
+    </symbol>
+
+    <symbol id="kg" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">角</text>
+    </symbol>
+
+    <symbol id="ks" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">金</text>
+    </symbol>
+
+    <symbol id="gs" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">銀</text>
+    </symbol>
+
+    <symbol id="km" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">桂</text>
+    </symbol>
+
+    <symbol id="kh" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">香</text>
+    </symbol>
+
+    <symbol id="hh" viewBox="0 0 60 60">
+        <use href="#w" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">歩</text>
+    </symbol>
+
+    <g fill="none" stroke="black" stroke-width="0.05">
+        <rect x="1" y="1" width="9" height="9" />
+        <path d="M1,2h9M1,3h9M1,4h9M1,5h9M1,6h9M1,7h9M1,8h9M1,9h9" />
+        <path d="M2,1v9M3,1v9M4,1v9M5,1v9M6,1v9M7,1v9M8,1v9M9,1v9" />
+    </g>
+
+    <use href="#kh" x="-2" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#km" x="-3" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#gs" x="-4" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#ks" x="-5" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#ts" x="-6" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#ks" x="-7" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#gs" x="-8" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#km" x="-9" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#kh" x="-10" y="-2" width="1" height="1" transform="rotate(180)" />
+    <use href="#hs" x="-3" y="-3" width="1" height="1" transform="rotate(180)" />
+    <use href="#kg" x="-9" y="-3" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-2" y="-4" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-3" y="-4" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-4" y="-4" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-5" y="-4" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-6" y="-4" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-7" y="-4" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-8" y="-4" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-9" y="-4" width="1" height="1" transform="rotate(180)" />
+    <use href="#hh" x="-10" y="-4" width="1" height="1" transform="rotate(180)" />
+
+    <use href="#hh" x="1" y="7" width="1" height="1" />
+    <use href="#hh" x="2" y="7" width="1" height="1" />
+    <use href="#hh" x="3" y="7" width="1" height="1" />
+    <use href="#hh" x="4" y="7" width="1" height="1" />
+    <use href="#hh" x="5" y="7" width="1" height="1" />
+    <use href="#hh" x="6" y="7" width="1" height="1" />
+    <use href="#hh" x="7" y="7" width="1" height="1" />
+    <use href="#hh" x="8" y="7" width="1" height="1" />
+    <use href="#hh" x="9" y="7" width="1" height="1" />
+    <use href="#kg" x="2" y="8" width="1" height="1" />
+    <use href="#hs" x="8" y="8" width="1" height="1" />
+    <use href="#kh" x="1" y="9" width="1" height="1" />
+    <use href="#km" x="2" y="9" width="1" height="1" />
+    <use href="#gs" x="3" y="9" width="1" height="1" />
+    <use href="#ks" x="4" y="9" width="1" height="1" />
+    <use href="#os" x="5" y="9" width="1" height="1" />
+    <use href="#ks" x="6" y="9" width="1" height="1" />
+    <use href="#gs" x="7" y="9" width="1" height="1" />
+    <use href="#km" x="8" y="9" width="1" height="1" />
+    <use href="#kh" x="9" y="9" width="1" height="1" />
+</svg>

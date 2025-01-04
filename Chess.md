@@ -98,7 +98,7 @@
 
 ## 初期配置
 
-![initial board](/mikiymk/browser-games/wiki/images/chess/init.svg)
+![初期配置](/mikiymk/browser-games/wiki/images/chess/init.svg)
 
 ## 特殊な駒の動かし方
 

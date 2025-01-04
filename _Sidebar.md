@@ -1,4 +1,4 @@
-[ホーム](Home)
+# [ゲームWiki](Home)
 
 - [ボードゲーム](List-Board-Game)
 - [カードゲーム](List-Card-Game)

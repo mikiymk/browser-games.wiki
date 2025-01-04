@@ -48,12 +48,16 @@
 - 縦・横・斜めに1マスずつ移動できる
 - `ロイヤル駒`: この駒が次に取られるような移動はできない
 
+![王将](/mikiymk/browser-games/wiki/images/shogi/王将.svg)
+
 ### 飛車
 
 - 各プレイヤーが1つずつ持つ
 - 縦・横に何マスでも移動できる
 - 他の駒を飛び越えて移動できない
 - 成ると龍王になる
+
+![飛車](/mikiymk/browser-games/wiki/images/shogi/飛車.svg)
 
 ### 龍王
 
@@ -62,12 +66,16 @@
 - 斜めに1マスずつ移動できる
 - 取られた場合は飛車として扱う
 
+![龍王](/mikiymk/browser-games/wiki/images/shogi/龍王.svg)
+
 ### 角行
 
 - 各プレイヤーが1つずつ持つ
 - 斜めに何マスでも移動できる
 - 他の駒を飛び越えて移動できない
 - 成ると龍馬になる
+
+![角行](/mikiymk/browser-games/wiki/images/shogi/角行.svg)
 
 ### 龍馬
 
@@ -76,16 +84,22 @@
 - 縦・横に1マスずつ移動できる
 - 取られた場合は角行として扱う
 
+![龍馬](/mikiymk/browser-games/wiki/images/shogi/龍馬.svg)
+
 ### 金将
 
 - 各プレイヤーが2つずつ持つ
 - 縦・横・斜め前に1マスずつ移動できる
+
+![金将](/mikiymk/browser-games/wiki/images/shogi/金将.svg)
 
 ### 銀将
 
 - 各プレイヤーが2つずつ持つ
 - 前・斜めに1マスずつ移動できる
 - 成ると成銀になる
+
+![銀将](/mikiymk/browser-games/wiki/images/shogi/銀将.svg)
 
 ### 成銀
 
@@ -99,6 +113,8 @@
 - 他の駒を飛び越えて移動できる
 - 成ると成桂になる
 
+![桂馬](/mikiymk/browser-games/wiki/images/shogi/桂馬.svg)
+
 ### 成桂
 
 - 縦・横・斜め前に1マスずつ移動できる
@@ -111,6 +127,8 @@
 - 他の駒を飛び越えて移動できない
 - 成ると成香になる
 
+![香車](/mikiymk/browser-games/wiki/images/shogi/香車.svg)
+
 ### 成香
 
 - 縦・横・斜め前に1マスずつ移動できる
@@ -122,6 +140,8 @@
 - 前に1マスずつ移動できる
 - 成るとと金になる
 
+![歩兵](/mikiymk/browser-games/wiki/images/shogi/歩兵.svg)
+
 ### と金
 
 - 縦・横・斜め前に1マスずつ移動できる
@@ -129,7 +149,7 @@
 
 ## 初期配置
 
-// TODO: 初期配置のイラスト
+![初期配置](/mikiymk/browser-games/wiki/images/shogi/init.svg)
 
 ## 禁じ手
 

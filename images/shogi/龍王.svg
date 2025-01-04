@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 7" height="150" width="150">
+    <symbol id="k" viewBox="0 0 60 60">
+        <path d="M30,5L45,10L50,55L10,55L15,10Z" fill="none" stroke="black" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">龍</text>
+    </symbol>
+
+    <g fill="none" stroke="black" stroke-width="0.05">
+        <rect x="1" y="1" width="5" height="5" />
+        <path d="M1,2h5M1,3h5M1,4h5M1,5h5" />
+        <path d="M2,1v5M3,1v5M4,1v5M5,1v5" />
+    </g>
+
+    <use href="#k" x="3" y="3" width="1" height="1" />
+
+    <g fill="gray">
+        <circle cx="2.5" cy="2.5" r="0.3" />
+        <circle cx="4.5" cy="2.5" r="0.3" />
+        <circle cx="2.5" cy="4.5" r="0.3" />
+        <circle cx="4.5" cy="4.5" r="0.3" />
+
+        <g transform="scale(0.1)">
+            <path d="M28,33 28,37 15,37 15,39 11,35 15,31 15,33" />
+            <path d="M42,33 42,37 55,37 55,39 59,35 55,31 55,33" />
+            <path d="M33,28 37,28 37,15 39,15 35,11 31,15 33,15" />
+            <path d="M33,42 37,42 37,55 39,55 35,59 31,55 33,55" />
+        </g>
+    </g>
+</svg>

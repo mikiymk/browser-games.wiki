@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7 7" height="150" width="150">
+    <symbol id="k" viewBox="0 0 60 60">
+        <path d="M30,5L45,10L50,55L10,55L15,10Z" fill="none" stroke="black" />
+        <text x="30" y="43" text-anchor="middle" font-size="30">角</text>
+    </symbol>
+
+    <g fill="none" stroke="black" stroke-width="0.05">
+        <rect x="1" y="1" width="5" height="5" />
+        <path d="M1,2h5M1,3h5M1,4h5M1,5h5" />
+        <path d="M2,1v5M3,1v5M4,1v5M5,1v5" />
+    </g>
+
+    <use href="#k" x="3" y="3" width="1" height="1" />
+
+    <g fill="gray">
+        <g transform="rotate(45,3.5,3.5) scale(0.1)">
+            <path d="M24,33 24,37 9,37 9,39 5,35 9,31 9,33" />
+            <path d="M46,33 46,37 61,37 61,39 65,35 61,31 61,33" />
+            <path d="M33,24 37,24 37,9 39,9 35,5 31,9 33,9" />
+            <path d="M33,46 37,46 37,61 39,61 35,65 31,61 33,61" />
+        </g>
+    </g>
+</svg>
